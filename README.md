@@ -1,5 +1,69 @@
 # Bearing anomaly detection across motor loads
 
+**Can we stop false alarms at 0 hp without missing bearing damage?** On the original benchmark, a robust vibration threshold eliminated all 65 false positives from Isolation Forest while retaining all 480 detections. On 880 additional fault windows, it missed one. With healthy calibration at each load, a separate experiment caught every tested fault and produced no false alarms. Its healthy test data came from the same runs used for calibration.
+
+[Phase 2 executed notebook](notebooks/02_false_alarm_optimisation.ipynb) · [Before and after](results/optimisation/performance_comparison.csv) · [Larger defects](results/optimisation/stress_recall.csv) · [Phase 1 notebook](notebooks/bearing_anomaly_detection.ipynb)
+
+## Phase 2 · Alarm optimisation
+
+### A. Generalising to a load absent from training
+
+The primary comparison reuses the same 160 healthy and 480 faulty windows as Phase 1. Each fold withholds an entire load, including all its recordings. All rows below caught **480/480 original faults**. The last column reports a separate challenge using larger defects. Phase 1 predictions are frozen and only cover the original data.
+
+| Detector | False alarms | Overall FPR | 0 hp FPR | Extra faults caught |
+|---|---:|---:|---:|---:|
+| Original Isolation Forest | 65/160 | 40.63% | 100% | — |
+| Tuned Isolation Forest (IF) | 43/160 | 26.88% | 87.5% | 877/880 |
+| Original One-Class SVM | 132/160 | 82.50% | 100% | — |
+| Tuned One-Class SVM | 36/160 | 22.50% | 90% | 878/880 |
+| Healthy RMS maximum | 40/160 | 25% | 100% | 880/880 |
+| RMS midpoint | 0/160 | 0% | 0% | 866/880 |
+| MAD 5 | 27/160 | 16.88% | 67.5% | 880/880 |
+| MAD 8 | 0/160 | 0% | 0% | 879/880 |
+| Tuned IF AND midpoint | 0/160 | 0% | 0% | 863/880 |
+| Tuned IF OR midpoint | 43/160 | 26.88% | 87.5% | 880/880 |
+
+![Before and after optimisation](results/optimisation/figures/comparison.png)
+
+**How the threshold works.** Let $r$ be window RMS and $m$ the median healthy training RMS. Estimate dispersion with the scaled median absolute deviation and trigger an alarm above the limit
+
+$$d=1.4826\,\mathrm{median}(|r-m|),\qquad \tau=m+kd,\qquad \hat y=\mathbf{1}[r>\tau].$$
+
+We compared multipliers 3, 5, 8 and 12. A larger multiplier allows more healthy variation but can suppress weak faults. The 8-MAD rule missed window 36 of recording 191, a 0.014-inch ball fault at 2 hp. Among unseen-load candidates detecting every original and additional fault window, 5 MAD had the lowest false alarm rate. It still exceeded the 5% target. A fixed percentile or maximum also failed at 0 hp because all healthy windows there exceeded the training range.
+
+**Model selection.** The [search](results/optimisation/search.csv) compares 15 candidates per outer fold, combining three feature sets with two forest and three SVM configurations. Inner folds fit healthy windows at two loads and score a third. Thresholds use labelled development faults, prioritising zero missed faults then fewer false alarms. The midpoint splits the maximum healthy and minimum faulty scores when separated. With overlapping scores we place the threshold immediately below the smallest fault score. The final model refits on healthy data from all three development loads. MAD and percentile rules only use healthy values to calculate limits. Comparing winners on the previously inspected benchmark remains exploratory.
+
+[Load effects](results/optimisation/figures/load_shift.png) · [ROC and precision–recall](results/optimisation/figures/ranking.png) · [Confusion matrices](results/optimisation/figures/confusion.png) · [Threshold sensitivity](results/optimisation/figures/sensitivity.png)
+
+### B. Calibrating at a known load
+
+Use the first two seconds of healthy vibration at each load to compute a local 5-MAD limit. Skip 0.5 seconds and evaluate the last 20 windows of each five-second segment. Compare the original forest on precisely those same windows.
+
+| Same late windows | Healthy alarms | Healthy alarms at 0 hp | Original faults caught |
+|---|---:|---:|---:|
+| Original forest | 34/80 | 20/20 | 240/240 |
+| Local MAD 5 | 0/80 | 0/20 | 240/240 |
+
+Local MAD 5 also detected 880/880 additional fault windows. **This result assumes a verified healthy commissioning period and known load.** The time gap prevents overlap, but the calibration and evaluation windows share a healthy recording. The additional files contain faults only. They add no independent healthy evidence. The local stress check extended the experiment after examining the unseen-load results.
+
+**Recommendation.** Trial local MAD 5 using fresh healthy runs at each load. Freeze the rule before collecting independent test data. Check different machines, changing loads, alarm episodes per hour and delay to detection. No evaluated unseen-load rule combined 100% recall across both fault sets with at most 5% false alarms overall and at 0 hp.
+
+[Known-load metrics](results/optimisation/known_by_load.csv) · [Window decisions](results/optimisation/scores.csv) · [Data exclusions](data/README.md)
+
+### Reproduce Phase 2
+
+After the environment setup below, run these commands from the repository root. The first reads frozen Phase 1 predictions and checks both data manifests. The notebook uses saved scores by default and regenerates figures and the threshold sweep. Set REBUILD to True in the notebook to run all Phase 2 fits there instead.
+
+```powershell
+python -m src.optimise
+python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=240 notebooks/02_false_alarm_optimisation.ipynb
+python -m unittest -v
+```
+
+The [pipeline](src/optimise.py) uses [spectral features](src/feature_selection.py), [threshold calculations](src/threshold_optimisation.py) and [grouped model tuning](src/model_tuning.py). All new outputs live under [results/optimisation](results/optimisation).
+
+## Phase 1 · Original benchmark
+
 **Can a detector learn healthy vibration at three motor loads and recognize damage at a fourth?** Both machine learning models flagged every faulty window in this CWRU sample. Healthy operation proved harder to recognize. Isolation Forest raised 65 false alarms in 160 healthy windows, compared with 132 for One-Class SVM. A simple RMS threshold reduced the count to 40, all at 0 hp.
 
 [Read the executed notebook](notebooks/bearing_anomaly_detection.ipynb) · [Inspect data sources](data/README.md) · [View predictions](results/predictions.csv)
