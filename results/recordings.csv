@@ -1,0 +1,17 @@
+id,condition,hp,channel,samples,unused
+97,Healthy,0,X097_DE_time,243938,3938
+98,Healthy,1,X098_DE_time,483903,243903
+99,Healthy,2,X099_DE_time,485063,245063
+100,Healthy,3,X100_DE_time,485643,245643
+109,Inner race,0,X109_DE_time,243938,3938
+110,Inner race,1,X110_DE_time,486224,246224
+111,Inner race,2,X111_DE_time,485643,245643
+112,Inner race,3,X112_DE_time,485643,245643
+122,Ball,0,X122_DE_time,244739,4739
+123,Ball,1,X123_DE_time,487384,247384
+124,Ball,2,X124_DE_time,486804,246804
+125,Ball,3,X125_DE_time,488545,248545
+135,Outer race,0,X135_DE_time,243538,3538
+136,Outer race,1,X136_DE_time,486804,246804
+137,Outer race,2,X137_DE_time,486804,246804
+138,Outer race,3,X138_DE_time,487964,247964
