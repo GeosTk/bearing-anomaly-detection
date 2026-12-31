@@ -9,9 +9,9 @@ BASE = "https://engineering.case.edu/sites/default/files/"
 STARTS = {"Healthy": 97, "Inner race": 109, "Ball": 122, "Outer race": 135}
 
 
-def download():
+def download(manifest="sha256.txt"):
     RAW.mkdir(exist_ok=True)
-    for line in (ROOT / "data" / "sha256.txt").read_text().splitlines():
+    for line in (ROOT / "data" / manifest).read_text().splitlines():
         expected, name = line.split()
         path = RAW / name
         if path.exists():

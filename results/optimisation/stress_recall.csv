@@ -1,0 +1,73 @@
+model,mil,condition,sum,size,mean
+AND,14,Ball,146,160,0.9125
+AND,14,Inner race,80,80,1.0
+AND,14,Outer race,160,160,1.0
+AND,21,Ball,157,160,0.98125
+AND,21,Inner race,160,160,1.0
+AND,21,Outer race,160,160,1.0
+IF,14,Ball,160,160,1.0
+IF,14,Inner race,80,80,1.0
+IF,14,Outer race,160,160,1.0
+IF,21,Ball,157,160,0.98125
+IF,21,Inner race,160,160,1.0
+IF,21,Outer race,160,160,1.0
+Local MAD 5,14,Ball,160,160,1.0
+Local MAD 5,14,Inner race,80,80,1.0
+Local MAD 5,14,Outer race,160,160,1.0
+Local MAD 5,21,Ball,160,160,1.0
+Local MAD 5,21,Inner race,160,160,1.0
+Local MAD 5,21,Outer race,160,160,1.0
+MAD 12,14,Ball,158,160,0.9875
+MAD 12,14,Inner race,80,80,1.0
+MAD 12,14,Outer race,160,160,1.0
+MAD 12,21,Ball,160,160,1.0
+MAD 12,21,Inner race,160,160,1.0
+MAD 12,21,Outer race,160,160,1.0
+MAD 3,14,Ball,160,160,1.0
+MAD 3,14,Inner race,80,80,1.0
+MAD 3,14,Outer race,160,160,1.0
+MAD 3,21,Ball,160,160,1.0
+MAD 3,21,Inner race,160,160,1.0
+MAD 3,21,Outer race,160,160,1.0
+MAD 5,14,Ball,160,160,1.0
+MAD 5,14,Inner race,80,80,1.0
+MAD 5,14,Outer race,160,160,1.0
+MAD 5,21,Ball,160,160,1.0
+MAD 5,21,Inner race,160,160,1.0
+MAD 5,21,Outer race,160,160,1.0
+MAD 8,14,Ball,159,160,0.99375
+MAD 8,14,Inner race,80,80,1.0
+MAD 8,14,Outer race,160,160,1.0
+MAD 8,21,Ball,160,160,1.0
+MAD 8,21,Inner race,160,160,1.0
+MAD 8,21,Outer race,160,160,1.0
+OR,14,Ball,160,160,1.0
+OR,14,Inner race,80,80,1.0
+OR,14,Outer race,160,160,1.0
+OR,21,Ball,160,160,1.0
+OR,21,Inner race,160,160,1.0
+OR,21,Outer race,160,160,1.0
+RMS maximum,14,Ball,160,160,1.0
+RMS maximum,14,Inner race,80,80,1.0
+RMS maximum,14,Outer race,160,160,1.0
+RMS maximum,21,Ball,160,160,1.0
+RMS maximum,21,Inner race,160,160,1.0
+RMS maximum,21,Outer race,160,160,1.0
+RMS midpoint,14,Ball,146,160,0.9125
+RMS midpoint,14,Inner race,80,80,1.0
+RMS midpoint,14,Outer race,160,160,1.0
+RMS midpoint,21,Ball,160,160,1.0
+RMS midpoint,21,Inner race,160,160,1.0
+RMS midpoint,21,Outer race,160,160,1.0
+RMS p99,14,Ball,160,160,1.0
+RMS p99,14,Inner race,80,80,1.0
+RMS p99,14,Outer race,160,160,1.0
+RMS p99,21,Ball,160,160,1.0
+RMS p99,21,Inner race,160,160,1.0
+RMS p99,21,Outer race,160,160,1.0
+SVM,14,Ball,158,160,0.9875
+SVM,14,Inner race,80,80,1.0
+SVM,14,Outer race,160,160,1.0
+SVM,21,Ball,160,160,1.0
+SVM,21,Inner race,160,160,1.0
+SVM,21,Outer race,160,160,1.0

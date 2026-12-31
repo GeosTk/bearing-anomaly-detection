@@ -1,0 +1,1281 @@
+id,hp,window,condition,mil,model,score,alarm,fault
+97,0,20,Healthy,0,Local MAD 5,-5.42163818999016,False,False
+97,0,21,Healthy,0,Local MAD 5,-3.980206348275581,False,False
+97,0,22,Healthy,0,Local MAD 5,-3.364255035987455,False,False
+97,0,23,Healthy,0,Local MAD 5,-3.218718275920491,False,False
+97,0,24,Healthy,0,Local MAD 5,-1.9802310039884912,False,False
+97,0,25,Healthy,0,Local MAD 5,-2.988644980912779,False,False
+97,0,26,Healthy,0,Local MAD 5,-3.747292278892922,False,False
+97,0,27,Healthy,0,Local MAD 5,-2.9629594393172596,False,False
+97,0,28,Healthy,0,Local MAD 5,-3.5829087234783907,False,False
+97,0,29,Healthy,0,Local MAD 5,-4.101993143915503,False,False
+97,0,30,Healthy,0,Local MAD 5,-4.825442651317863,False,False
+97,0,31,Healthy,0,Local MAD 5,-2.8650883982465616,False,False
+97,0,32,Healthy,0,Local MAD 5,-3.959789011221237,False,False
+97,0,33,Healthy,0,Local MAD 5,-1.8831022993241109,False,False
+97,0,34,Healthy,0,Local MAD 5,-1.9432057288656917,False,False
+97,0,35,Healthy,0,Local MAD 5,-3.875820461923926,False,False
+97,0,36,Healthy,0,Local MAD 5,-4.3544354687538585,False,False
+97,0,37,Healthy,0,Local MAD 5,-4.319801814494353,False,False
+97,0,38,Healthy,0,Local MAD 5,-4.96456464578013,False,False
+97,0,39,Healthy,0,Local MAD 5,-5.117334267383283,False,False
+109,0,20,Inner race,7,Local MAD 5,409.83429265416976,True,True
+109,0,21,Inner race,7,Local MAD 5,419.5402549481428,True,True
+109,0,22,Inner race,7,Local MAD 5,401.9259149675796,True,True
+109,0,23,Inner race,7,Local MAD 5,427.0920907495461,True,True
+109,0,24,Inner race,7,Local MAD 5,405.048594252547,True,True
+109,0,25,Inner race,7,Local MAD 5,418.57245684536855,True,True
+109,0,26,Inner race,7,Local MAD 5,410.3601871413897,True,True
+109,0,27,Inner race,7,Local MAD 5,425.030353925497,True,True
+109,0,28,Inner race,7,Local MAD 5,402.7591037300855,True,True
+109,0,29,Inner race,7,Local MAD 5,413.9878241482165,True,True
+109,0,30,Inner race,7,Local MAD 5,414.4628868555023,True,True
+109,0,31,Inner race,7,Local MAD 5,419.9373871754395,True,True
+109,0,32,Inner race,7,Local MAD 5,400.94988367608244,True,True
+109,0,33,Inner race,7,Local MAD 5,415.3746459379264,True,True
+109,0,34,Inner race,7,Local MAD 5,408.71986071805486,True,True
+109,0,35,Inner race,7,Local MAD 5,418.9678457956077,True,True
+109,0,36,Inner race,7,Local MAD 5,414.7293584747136,True,True
+109,0,37,Inner race,7,Local MAD 5,417.6045566076215,True,True
+109,0,38,Inner race,7,Local MAD 5,413.84631452181964,True,True
+109,0,39,Inner race,7,Local MAD 5,410.57405964635234,True,True
+122,0,20,Ball,7,Local MAD 5,46.894015365718,True,True
+122,0,21,Ball,7,Local MAD 5,65.91408353619057,True,True
+122,0,22,Ball,7,Local MAD 5,59.15074938761592,True,True
+122,0,23,Ball,7,Local MAD 5,52.2218192172926,True,True
+122,0,24,Ball,7,Local MAD 5,56.71742397104922,True,True
+122,0,25,Ball,7,Local MAD 5,57.539983775609514,True,True
+122,0,26,Ball,7,Local MAD 5,57.16310494814502,True,True
+122,0,27,Ball,7,Local MAD 5,58.31254482623363,True,True
+122,0,28,Ball,7,Local MAD 5,56.55512360262571,True,True
+122,0,29,Ball,7,Local MAD 5,50.572312328356865,True,True
+122,0,30,Ball,7,Local MAD 5,61.014993545156244,True,True
+122,0,31,Ball,7,Local MAD 5,48.157038235510655,True,True
+122,0,32,Ball,7,Local MAD 5,53.68401051684989,True,True
+122,0,33,Ball,7,Local MAD 5,54.0884336566286,True,True
+122,0,34,Ball,7,Local MAD 5,59.68886445415376,True,True
+122,0,35,Ball,7,Local MAD 5,53.23082060913752,True,True
+122,0,36,Ball,7,Local MAD 5,58.492444668451434,True,True
+122,0,37,Ball,7,Local MAD 5,56.94853507870266,True,True
+122,0,38,Ball,7,Local MAD 5,59.23206849876276,True,True
+122,0,39,Ball,7,Local MAD 5,53.03161119181326,True,True
+135,0,20,Outer race,7,Local MAD 5,910.7932140842515,True,True
+135,0,21,Outer race,7,Local MAD 5,923.9847263100864,True,True
+135,0,22,Outer race,7,Local MAD 5,866.464995812685,True,True
+135,0,23,Outer race,7,Local MAD 5,899.8244812802362,True,True
+135,0,24,Outer race,7,Local MAD 5,942.6056234363145,True,True
+135,0,25,Outer race,7,Local MAD 5,940.1838066421149,True,True
+135,0,26,Outer race,7,Local MAD 5,919.4518589086824,True,True
+135,0,27,Outer race,7,Local MAD 5,946.2325129258577,True,True
+135,0,28,Outer race,7,Local MAD 5,986.8958706402535,True,True
+135,0,29,Outer race,7,Local MAD 5,967.680258571206,True,True
+135,0,30,Outer race,7,Local MAD 5,989.5716494019445,True,True
+135,0,31,Outer race,7,Local MAD 5,964.0104011199661,True,True
+135,0,32,Outer race,7,Local MAD 5,1007.9918043779221,True,True
+135,0,33,Outer race,7,Local MAD 5,978.6072776687873,True,True
+135,0,34,Outer race,7,Local MAD 5,1032.9826102435568,True,True
+135,0,35,Outer race,7,Local MAD 5,954.4290246313246,True,True
+135,0,36,Outer race,7,Local MAD 5,1019.2787621050641,True,True
+135,0,37,Outer race,7,Local MAD 5,963.2035857177253,True,True
+135,0,38,Outer race,7,Local MAD 5,982.8876842039399,True,True
+135,0,39,Outer race,7,Local MAD 5,956.3229277520373,True,True
+97,0,20,Healthy,0,RMS midpoint,-0.027704895754593326,False,False
+97,0,21,Healthy,0,RMS midpoint,-0.025931487327428768,False,False
+97,0,22,Healthy,0,RMS midpoint,-0.025173676089794733,False,False
+97,0,23,Healthy,0,RMS midpoint,-0.02499462071631417,False,False
+97,0,24,Healthy,0,RMS midpoint,-0.023470897081648442,False,False
+97,0,25,Healthy,0,RMS midpoint,-0.02471155917401685,False,False
+97,0,26,Healthy,0,RMS midpoint,-0.025644930751186443,False,False
+97,0,27,Healthy,0,RMS midpoint,-0.024679957987888204,False,False
+97,0,28,Healthy,0,RMS midpoint,-0.025442687971456643,False,False
+97,0,29,Healthy,0,RMS midpoint,-0.02608132287528811,False,False
+97,0,30,Healthy,0,RMS midpoint,-0.026971390248525337,False,False
+97,0,31,Healthy,0,RMS midpoint,-0.024559546238967986,False,False
+97,0,32,Healthy,0,RMS midpoint,-0.025906367667556843,False,False
+97,0,33,Healthy,0,RMS midpoint,-0.023351398636847542,False,False
+97,0,34,Healthy,0,RMS midpoint,-0.023425344504675566,False,False
+97,0,35,Healthy,0,RMS midpoint,-0.025803060297321767,False,False
+97,0,36,Healthy,0,RMS midpoint,-0.026391905265162913,False,False
+97,0,37,Healthy,0,RMS midpoint,-0.026349295123947875,False,False
+97,0,38,Healthy,0,RMS midpoint,-0.02714255346987464,False,False
+97,0,39,Healthy,0,RMS midpoint,-0.02733050750732917,False,False
+109,0,20,Inner race,7,RMS midpoint,0.4831887489377068,True,True
+109,0,21,Inner race,7,RMS midpoint,0.49513009422212817,True,True
+109,0,22,Inner race,7,RMS midpoint,0.4734589904928561,True,True
+109,0,23,Inner race,7,RMS midpoint,0.5044211955168251,True,True
+109,0,24,Inner race,7,RMS midpoint,0.4773008549494552,True,True
+109,0,25,Inner race,7,RMS midpoint,0.4939394022576631,True,True
+109,0,26,Inner race,7,RMS midpoint,0.4838357623367766,True,True
+109,0,27,Inner race,7,RMS midpoint,0.5018846194869693,True,True
+109,0,28,Inner race,7,RMS midpoint,0.4744840712008618,True,True
+109,0,29,Inner race,7,RMS midpoint,0.48829888147458356,True,True
+109,0,30,Inner race,7,RMS midpoint,0.4888833560117425,True,True
+109,0,31,Inner race,7,RMS midpoint,0.49561869008785353,True,True
+109,0,32,Inner race,7,RMS midpoint,0.4722581691515858,True,True
+109,0,33,Inner race,7,RMS midpoint,0.4900051025928305,True,True
+109,0,34,Inner race,7,RMS midpoint,0.48181765185922365,True,True
+109,0,35,Inner race,7,RMS midpoint,0.4944258533516862,True,True
+109,0,36,Inner race,7,RMS midpoint,0.4892111987868455,True,True
+109,0,37,Inner race,7,RMS midpoint,0.4927485846354899,True,True
+109,0,38,Inner race,7,RMS midpoint,0.48812478072509646,True,True
+109,0,39,Inner race,7,RMS midpoint,0.4840988918803757,True,True
+122,0,20,Ball,7,RMS midpoint,0.03665959114196107,True,True
+122,0,21,Ball,7,RMS midpoint,0.06006017672819197,True,True
+122,0,22,Ball,7,RMS midpoint,0.05173917713063547,True,True
+122,0,23,Ball,7,RMS midpoint,0.04321444304354205,True,True
+122,0,24,Ball,7,RMS midpoint,0.048745431831766495,True,True
+122,0,25,Ball,7,RMS midpoint,0.04975743562343998,True,True
+122,0,26,Ball,7,RMS midpoint,0.049293757723935266,True,True
+122,0,27,Ball,7,RMS midpoint,0.05070792543365968,True,True
+122,0,28,Ball,7,RMS midpoint,0.0485457520184277,True,True
+122,0,29,Ball,7,RMS midpoint,0.04118503774469348,True,True
+122,0,30,Ball,7,RMS midpoint,0.05403277590069022,True,True
+122,0,31,Ball,7,RMS midpoint,0.03821350117514555,True,True
+122,0,32,Ball,7,RMS midpoint,0.045013392045304884,True,True
+122,0,33,Ball,7,RMS midpoint,0.04551095799568017,True,True
+122,0,34,Ball,7,RMS midpoint,0.05240122563418961,True,True
+122,0,35,Ball,7,RMS midpoint,0.0444558278385318,True,True
+122,0,36,Ball,7,RMS midpoint,0.050929258060705807,True,True
+122,0,37,Ball,7,RMS midpoint,0.04902977020564092,True,True
+122,0,38,Ball,7,RMS midpoint,0.051839224869851375,True,True
+122,0,39,Ball,7,RMS midpoint,0.04421073844253709,True,True
+135,0,20,Outer race,7,RMS midpoint,1.0995236648298237,True,True
+135,0,21,Outer race,7,RMS midpoint,1.1157533180616497,True,True
+135,0,22,Outer race,7,RMS midpoint,1.0449862017538885,True,True
+135,0,23,Outer race,7,RMS midpoint,1.0860287199930156,True,True
+135,0,24,Outer race,7,RMS midpoint,1.1386627994046852,True,True
+135,0,25,Outer race,7,RMS midpoint,1.1356832132823378,True,True
+135,0,26,Outer race,7,RMS midpoint,1.110176484654593,True,True
+135,0,27,Outer race,7,RMS midpoint,1.1431249988642862,True,True
+135,0,28,Outer race,7,RMS midpoint,1.1931535462853966,True,True
+135,0,29,Outer race,7,RMS midpoint,1.169512381028606,True,True
+135,0,30,Outer race,7,RMS midpoint,1.1964455844296116,True,True
+135,0,31,Outer race,7,RMS midpoint,1.1649973176435906,True,True
+135,0,32,Outer race,7,RMS midpoint,1.2191080906395615,True,True
+135,0,33,Outer race,7,RMS midpoint,1.1829560050631556,True,True
+135,0,34,Outer race,7,RMS midpoint,1.2498545362509148,True,True
+135,0,35,Outer race,7,RMS midpoint,1.153209251557454,True,True
+135,0,36,Outer race,7,RMS midpoint,1.23299455087382,True,True
+135,0,37,Outer race,7,RMS midpoint,1.1640046843521001,True,True
+135,0,38,Outer race,7,RMS midpoint,1.1882222332686463,True,True
+135,0,39,Outer race,7,RMS midpoint,1.1555393400550895,True,True
+97,0,20,Healthy,0,Isolation Forest,0.1005183418932644,True,False
+97,0,21,Healthy,0,Isolation Forest,0.1066807997376634,True,False
+97,0,22,Healthy,0,Isolation Forest,0.1080079468634066,True,False
+97,0,23,Healthy,0,Isolation Forest,0.0901411173829537,True,False
+97,0,24,Healthy,0,Isolation Forest,0.0873971482438509,True,False
+97,0,25,Healthy,0,Isolation Forest,0.1010435466002706,True,False
+97,0,26,Healthy,0,Isolation Forest,0.0798842365833502,True,False
+97,0,27,Healthy,0,Isolation Forest,0.0696427367393647,True,False
+97,0,28,Healthy,0,Isolation Forest,0.1054731021388187,True,False
+97,0,29,Healthy,0,Isolation Forest,0.0795220253250353,True,False
+97,0,30,Healthy,0,Isolation Forest,0.0829354353260427,True,False
+97,0,31,Healthy,0,Isolation Forest,0.0754536018103432,True,False
+97,0,32,Healthy,0,Isolation Forest,0.0971580669441867,True,False
+97,0,33,Healthy,0,Isolation Forest,0.0919283888955838,True,False
+97,0,34,Healthy,0,Isolation Forest,0.102619459590377,True,False
+97,0,35,Healthy,0,Isolation Forest,0.0993316085295381,True,False
+97,0,36,Healthy,0,Isolation Forest,0.0956968544125866,True,False
+97,0,37,Healthy,0,Isolation Forest,0.0938028934556111,True,False
+97,0,38,Healthy,0,Isolation Forest,0.0941693653143388,True,False
+97,0,39,Healthy,0,Isolation Forest,0.1030935679869923,True,False
+109,0,20,Inner race,7,Isolation Forest,0.1903462992054686,True,True
+109,0,21,Inner race,7,Isolation Forest,0.1912896593702489,True,True
+109,0,22,Inner race,7,Isolation Forest,0.1779837944691572,True,True
+109,0,23,Inner race,7,Isolation Forest,0.1680780481867018,True,True
+109,0,24,Inner race,7,Isolation Forest,0.1903462992054686,True,True
+109,0,25,Inner race,7,Isolation Forest,0.1796825843700782,True,True
+109,0,26,Inner race,7,Isolation Forest,0.1852827987499613,True,True
+109,0,27,Inner race,7,Isolation Forest,0.1665961444901131,True,True
+109,0,28,Inner race,7,Isolation Forest,0.1874373369411068,True,True
+109,0,29,Inner race,7,Isolation Forest,0.1838480485369622,True,True
+109,0,30,Inner race,7,Isolation Forest,0.1839617929225708,True,True
+109,0,31,Inner race,7,Isolation Forest,0.1615911381338878,True,True
+109,0,32,Inner race,7,Isolation Forest,0.1903462992054686,True,True
+109,0,33,Inner race,7,Isolation Forest,0.1905406409692968,True,True
+109,0,34,Inner race,7,Isolation Forest,0.1852827987499613,True,True
+109,0,35,Inner race,7,Isolation Forest,0.1818459864121209,True,True
+109,0,36,Inner race,7,Isolation Forest,0.1903462992054686,True,True
+109,0,37,Inner race,7,Isolation Forest,0.1876309086563756,True,True
+109,0,38,Inner race,7,Isolation Forest,0.1849255614547792,True,True
+109,0,39,Inner race,7,Isolation Forest,0.1847327056984,True,True
+122,0,20,Ball,7,Isolation Forest,0.1693702578446239,True,True
+122,0,21,Ball,7,Isolation Forest,0.1520857307473117,True,True
+122,0,22,Ball,7,Isolation Forest,0.1213463365356736,True,True
+122,0,23,Ball,7,Isolation Forest,0.1642697497854932,True,True
+122,0,24,Ball,7,Isolation Forest,0.1260114160938179,True,True
+122,0,25,Ball,7,Isolation Forest,0.1580338790171116,True,True
+122,0,26,Ball,7,Isolation Forest,0.1426075665601125,True,True
+122,0,27,Ball,7,Isolation Forest,0.1317233767199042,True,True
+122,0,28,Ball,7,Isolation Forest,0.1596662225252243,True,True
+122,0,29,Ball,7,Isolation Forest,0.1222640967554988,True,True
+122,0,30,Ball,7,Isolation Forest,0.1383924279311873,True,True
+122,0,31,Ball,7,Isolation Forest,0.1251496476560734,True,True
+122,0,32,Ball,7,Isolation Forest,0.1553072313034191,True,True
+122,0,33,Ball,7,Isolation Forest,0.16152539402373,True,True
+122,0,34,Ball,7,Isolation Forest,0.1177636918369399,True,True
+122,0,35,Ball,7,Isolation Forest,0.140596127527617,True,True
+122,0,36,Ball,7,Isolation Forest,0.1170924976213388,True,True
+122,0,37,Ball,7,Isolation Forest,0.1482529848523666,True,True
+122,0,38,Ball,7,Isolation Forest,0.1523097471186646,True,True
+122,0,39,Ball,7,Isolation Forest,0.1391220436048706,True,True
+135,0,20,Outer race,7,Isolation Forest,0.1755554283872709,True,True
+135,0,21,Outer race,7,Isolation Forest,0.1701295632538597,True,True
+135,0,22,Outer race,7,Isolation Forest,0.1746722203444537,True,True
+135,0,23,Outer race,7,Isolation Forest,0.1814334794706049,True,True
+135,0,24,Outer race,7,Isolation Forest,0.177534200184423,True,True
+135,0,25,Outer race,7,Isolation Forest,0.1668296360596417,True,True
+135,0,26,Outer race,7,Isolation Forest,0.1800910245322943,True,True
+135,0,27,Outer race,7,Isolation Forest,0.1759080722744744,True,True
+135,0,28,Outer race,7,Isolation Forest,0.1722987303278031,True,True
+135,0,29,Outer race,7,Isolation Forest,0.1806660578146233,True,True
+135,0,30,Outer race,7,Isolation Forest,0.1789423268644381,True,True
+135,0,31,Outer race,7,Isolation Forest,0.1835480832213474,True,True
+135,0,32,Outer race,7,Isolation Forest,0.1615540469514,True,True
+135,0,33,Outer race,7,Isolation Forest,0.1613673763691673,True,True
+135,0,34,Outer race,7,Isolation Forest,0.1668296360596417,True,True
+135,0,35,Outer race,7,Isolation Forest,0.1829707623963881,True,True
+135,0,36,Outer race,7,Isolation Forest,0.1723104415611448,True,True
+135,0,37,Outer race,7,Isolation Forest,0.1790939667354145,True,True
+135,0,38,Outer race,7,Isolation Forest,0.1856688525900049,True,True
+135,0,39,Outer race,7,Isolation Forest,0.1820095791426698,True,True
+97,0,20,Healthy,0,One-Class SVM,0.6457376274912453,True,False
+97,0,21,Healthy,0,One-Class SVM,0.6457661431348687,True,False
+97,0,22,Healthy,0,One-Class SVM,0.6457692797224093,True,False
+97,0,23,Healthy,0,One-Class SVM,0.6457690724752964,True,False
+97,0,24,Healthy,0,One-Class SVM,0.6457701017753019,True,False
+97,0,25,Healthy,0,One-Class SVM,0.6457697761402335,True,False
+97,0,26,Healthy,0,One-Class SVM,0.6457520977655541,True,False
+97,0,27,Healthy,0,One-Class SVM,0.6457685927612618,True,False
+97,0,28,Healthy,0,One-Class SVM,0.6457700672438786,True,False
+97,0,29,Healthy,0,One-Class SVM,0.6457679535060084,True,False
+97,0,30,Healthy,0,One-Class SVM,0.645757323561858,True,False
+97,0,31,Healthy,0,One-Class SVM,0.6457698533932701,True,False
+97,0,32,Healthy,0,One-Class SVM,0.645769213000954,True,False
+97,0,33,Healthy,0,One-Class SVM,0.6457701026710054,True,False
+97,0,34,Healthy,0,One-Class SVM,0.6457701031805354,True,False
+97,0,35,Healthy,0,One-Class SVM,0.6457693492169031,True,False
+97,0,36,Healthy,0,One-Class SVM,0.6457700008301088,True,False
+97,0,37,Healthy,0,One-Class SVM,0.6457690636438569,True,False
+97,0,38,Healthy,0,One-Class SVM,0.6457687449034948,True,False
+97,0,39,Healthy,0,One-Class SVM,0.645769407205373,True,False
+109,0,20,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,21,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,22,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,23,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,24,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,25,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,26,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,27,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,28,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,29,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,30,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,31,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,32,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,33,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,34,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,35,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,36,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,37,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,38,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+109,0,39,Inner race,7,One-Class SVM,0.6457701075038671,True,True
+122,0,20,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,21,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,22,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,23,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,24,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,25,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,26,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,27,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,28,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,29,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,30,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,31,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,32,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,33,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,34,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,35,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,36,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,37,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,38,Ball,7,One-Class SVM,0.6457701075038671,True,True
+122,0,39,Ball,7,One-Class SVM,0.6457701075038671,True,True
+135,0,20,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,21,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,22,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,23,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,24,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,25,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,26,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,27,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,28,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,29,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,30,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,31,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,32,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,33,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,34,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,35,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,36,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,37,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,38,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+135,0,39,Outer race,7,One-Class SVM,0.6457701075038671,True,True
+98,1,20,Healthy,0,Local MAD 5,-3.9995596589100844,False,False
+98,1,21,Healthy,0,Local MAD 5,-5.194679839468129,False,False
+98,1,22,Healthy,0,Local MAD 5,-4.85587014416895,False,False
+98,1,23,Healthy,0,Local MAD 5,-5.329241940413883,False,False
+98,1,24,Healthy,0,Local MAD 5,-6.116227907960647,False,False
+98,1,25,Healthy,0,Local MAD 5,-3.898002214642437,False,False
+98,1,26,Healthy,0,Local MAD 5,-4.763740319244238,False,False
+98,1,27,Healthy,0,Local MAD 5,-3.328833282041518,False,False
+98,1,28,Healthy,0,Local MAD 5,-2.748418159065698,False,False
+98,1,29,Healthy,0,Local MAD 5,-3.983469697204799,False,False
+98,1,30,Healthy,0,Local MAD 5,-4.755504493969785,False,False
+98,1,31,Healthy,0,Local MAD 5,-4.8129858895746604,False,False
+98,1,32,Healthy,0,Local MAD 5,-5.084897138078668,False,False
+98,1,33,Healthy,0,Local MAD 5,-3.426239618266526,False,False
+98,1,34,Healthy,0,Local MAD 5,-2.6612557786039277,False,False
+98,1,35,Healthy,0,Local MAD 5,-4.585804187028864,False,False
+98,1,36,Healthy,0,Local MAD 5,-4.677299796782972,False,False
+98,1,37,Healthy,0,Local MAD 5,-3.5320133764231425,False,False
+98,1,38,Healthy,0,Local MAD 5,-2.8785231385107815,False,False
+98,1,39,Healthy,0,Local MAD 5,-5.83007675861841,False,False
+110,1,20,Inner race,7,Local MAD 5,169.11447933250145,True,True
+110,1,21,Inner race,7,Local MAD 5,160.15375722175997,True,True
+110,1,22,Inner race,7,Local MAD 5,162.3090449460399,True,True
+110,1,23,Inner race,7,Local MAD 5,158.43757563704554,True,True
+110,1,24,Inner race,7,Local MAD 5,161.1365549764127,True,True
+110,1,25,Inner race,7,Local MAD 5,157.83283768499805,True,True
+110,1,26,Inner race,7,Local MAD 5,166.88408050593125,True,True
+110,1,27,Inner race,7,Local MAD 5,157.22544914269824,True,True
+110,1,28,Inner race,7,Local MAD 5,166.3792675029011,True,True
+110,1,29,Inner race,7,Local MAD 5,162.85592593958523,True,True
+110,1,30,Inner race,7,Local MAD 5,164.57352545864802,True,True
+110,1,31,Inner race,7,Local MAD 5,165.4564452800502,True,True
+110,1,32,Inner race,7,Local MAD 5,162.3779638019882,True,True
+110,1,33,Inner race,7,Local MAD 5,165.85416038080464,True,True
+110,1,34,Inner race,7,Local MAD 5,163.56184872616376,True,True
+110,1,35,Inner race,7,Local MAD 5,162.75517513144797,True,True
+110,1,36,Inner race,7,Local MAD 5,167.06625514673226,True,True
+110,1,37,Inner race,7,Local MAD 5,161.72905554586544,True,True
+110,1,38,Inner race,7,Local MAD 5,160.38176729036059,True,True
+110,1,39,Inner race,7,Local MAD 5,166.14128496012853,True,True
+123,1,20,Ball,7,Local MAD 5,51.62402975141093,True,True
+123,1,21,Ball,7,Local MAD 5,46.602821309228304,True,True
+123,1,22,Ball,7,Local MAD 5,50.328952548147434,True,True
+123,1,23,Ball,7,Local MAD 5,51.31500242169589,True,True
+123,1,24,Ball,7,Local MAD 5,49.49334501642984,True,True
+123,1,25,Ball,7,Local MAD 5,50.67952228333032,True,True
+123,1,26,Ball,7,Local MAD 5,53.29811681840278,True,True
+123,1,27,Ball,7,Local MAD 5,47.74837383069928,True,True
+123,1,28,Ball,7,Local MAD 5,49.36387994692991,True,True
+123,1,29,Ball,7,Local MAD 5,48.409131199863175,True,True
+123,1,30,Ball,7,Local MAD 5,57.88925920635193,True,True
+123,1,31,Ball,7,Local MAD 5,50.447201925564826,True,True
+123,1,32,Ball,7,Local MAD 5,52.369183499795156,True,True
+123,1,33,Ball,7,Local MAD 5,49.99405378678713,True,True
+123,1,34,Ball,7,Local MAD 5,53.14929900176096,True,True
+123,1,35,Ball,7,Local MAD 5,49.65338900707949,True,True
+123,1,36,Ball,7,Local MAD 5,57.941537054093075,True,True
+123,1,37,Ball,7,Local MAD 5,49.371553994983394,True,True
+123,1,38,Ball,7,Local MAD 5,54.06397464670079,True,True
+123,1,39,Ball,7,Local MAD 5,56.760156675317056,True,True
+136,1,20,Outer race,7,Local MAD 5,775.8146282555056,True,True
+136,1,21,Outer race,7,Local MAD 5,727.189533877959,True,True
+136,1,22,Outer race,7,Local MAD 5,754.6764638350511,True,True
+136,1,23,Outer race,7,Local MAD 5,805.7277079528715,True,True
+136,1,24,Outer race,7,Local MAD 5,748.5018583591616,True,True
+136,1,25,Outer race,7,Local MAD 5,729.1312452378207,True,True
+136,1,26,Outer race,7,Local MAD 5,782.5674021799563,True,True
+136,1,27,Outer race,7,Local MAD 5,806.7335399818345,True,True
+136,1,28,Outer race,7,Local MAD 5,774.3252975684137,True,True
+136,1,29,Outer race,7,Local MAD 5,765.3367896939966,True,True
+136,1,30,Outer race,7,Local MAD 5,755.0347328917316,True,True
+136,1,31,Outer race,7,Local MAD 5,813.3393237098286,True,True
+136,1,32,Outer race,7,Local MAD 5,764.6923736458195,True,True
+136,1,33,Outer race,7,Local MAD 5,717.0530984411539,True,True
+136,1,34,Outer race,7,Local MAD 5,793.419878322336,True,True
+136,1,35,Outer race,7,Local MAD 5,804.1621827253194,True,True
+136,1,36,Outer race,7,Local MAD 5,778.2431339715631,True,True
+136,1,37,Outer race,7,Local MAD 5,758.1371265338836,True,True
+136,1,38,Outer race,7,Local MAD 5,750.8306482616664,True,True
+136,1,39,Outer race,7,Local MAD 5,807.0271385188629,True,True
+98,1,20,Healthy,0,RMS midpoint,-0.03746089875543265,False,False
+98,1,21,Healthy,0,RMS midpoint,-0.038979098374939306,False,False
+98,1,22,Healthy,0,RMS midpoint,-0.03854869751747224,False,False
+98,1,23,Healthy,0,RMS midpoint,-0.039150036941436,False,False
+98,1,24,Healthy,0,RMS midpoint,-0.04014977053804272,False,False
+98,1,25,Healthy,0,RMS midpoint,-0.0373318870662708,False,False
+98,1,26,Healthy,0,RMS midpoint,-0.03843166203650446,False,False
+98,1,27,Healthy,0,RMS midpoint,-0.036608853457628834,False,False
+98,1,28,Healthy,0,RMS midpoint,-0.035871533451496615,False,False
+98,1,29,Healthy,0,RMS midpoint,-0.0374404591593684,False,False
+98,1,30,Healthy,0,RMS midpoint,-0.0384211998026627,False,False
+98,1,31,Healthy,0,RMS midpoint,-0.038494220269018886,False,False
+98,1,32,Healthy,0,RMS midpoint,-0.03883963787700004,False,False
+98,1,33,Healthy,0,RMS midpoint,-0.03673259186067822,False,False
+98,1,34,Healthy,0,RMS midpoint,-0.03576080827506242,False,False
+98,1,35,Healthy,0,RMS midpoint,-0.038205624042484704,False,False
+98,1,36,Healthy,0,RMS midpoint,-0.03832185385951478,False,False
+98,1,37,Healthy,0,RMS midpoint,-0.03686695966903719,False,False
+98,1,38,Healthy,0,RMS midpoint,-0.036036809993138824,False,False
+98,1,39,Healthy,0,RMS midpoint,-0.03978626352584423,False,False
+110,1,20,Inner race,7,RMS midpoint,0.18245143508642409,True,True
+110,1,21,Inner race,7,RMS midpoint,0.17106834146927818,True,True
+110,1,22,Inner race,7,RMS midpoint,0.17380627281389094,True,True
+110,1,23,Inner race,7,RMS midpoint,0.16888822078241872,True,True
+110,1,24,Inner race,7,RMS midpoint,0.1723168210794786,True,True
+110,1,25,Inner race,7,RMS midpoint,0.1681200027039063,True,True
+110,1,26,Inner race,7,RMS midpoint,0.17961808769179988,True,True
+110,1,27,Inner race,7,RMS midpoint,0.16734841749531104,True,True
+110,1,28,Inner race,7,RMS midpoint,0.1789768074912057,True,True
+110,1,29,Inner race,7,RMS midpoint,0.17450099333641467,True,True
+110,1,30,Inner race,7,RMS midpoint,0.17668291527090024,True,True
+110,1,31,Inner race,7,RMS midpoint,0.1778045167288237,True,True
+110,1,32,Inner race,7,RMS midpoint,0.17389382265413267,True,True
+110,1,33,Inner race,7,RMS midpoint,0.1783097470181788,True,True
+110,1,34,Inner race,7,RMS midpoint,0.17539774976595146,True,True
+110,1,35,Inner race,7,RMS midpoint,0.17437300634308356,True,True
+110,1,36,Inner race,7,RMS midpoint,0.17984950999965404,True,True
+110,1,37,Inner race,7,RMS midpoint,0.1730694936171313,True,True
+110,1,38,Inner race,7,RMS midpoint,0.17135798999586527,True,True
+110,1,39,Inner race,7,RMS midpoint,0.178674490609804,True,True
+123,1,20,Ball,7,RMS midpoint,0.03319953661510218,True,True
+123,1,21,Ball,7,RMS midpoint,0.026820933968776092,True,True
+123,1,22,Ball,7,RMS midpoint,0.03155435837343924,True,True
+123,1,23,Ball,7,RMS midpoint,0.03280696925491296,True,True
+123,1,24,Ball,7,RMS midpoint,0.03049285923942062,True,True
+123,1,25,Ball,7,RMS midpoint,0.0319996983879612,True,True
+123,1,26,Ball,7,RMS midpoint,0.03532618328166694,True,True
+123,1,27,Ball,7,RMS midpoint,0.02827616619605723,True,True
+123,1,28,Ball,7,RMS midpoint,0.03032839559597146,True,True
+123,1,29,Ball,7,RMS midpoint,0.029115547542611378,True,True
+123,1,30,Ball,7,RMS midpoint,0.04115845918151041,True,True
+123,1,31,Ball,7,RMS midpoint,0.03170457436236025,True,True
+123,1,32,Ball,7,RMS midpoint,0.03414612939771476,True,True
+123,1,33,Ball,7,RMS midpoint,0.031128925701192786,True,True
+123,1,34,Ball,7,RMS midpoint,0.03513713522083013,True,True
+123,1,35,Ball,7,RMS midpoint,0.030696168270312532,True,True
+123,1,36,Ball,7,RMS midpoint,0.04122486941358612,True,True
+123,1,37,Ball,7,RMS midpoint,0.03033814418613369,True,True
+123,1,38,Ball,7,RMS midpoint,0.036299077123167725,True,True
+123,1,39,Ball,7,RMS midpoint,0.039724123906374545,True,True
+136,1,20,Outer race,7,RMS midpoint,0.9531621554253974,True,True
+136,1,21,Outer race,7,RMS midpoint,0.8913921334783192,True,True
+136,1,22,Outer race,7,RMS midpoint,0.9263096650212791,True,True
+136,1,23,Outer race,7,RMS midpoint,0.9911617030471332,True,True
+136,1,24,Outer race,7,RMS midpoint,0.9184658650113738,True,True
+136,1,25,Outer race,7,RMS midpoint,0.8938587518951863,True,True
+136,1,26,Outer race,7,RMS midpoint,0.961740421418637,True,True
+136,1,27,Outer race,7,RMS midpoint,0.9924394438371401,True,True
+136,1,28,Outer race,7,RMS midpoint,0.9512702107329342,True,True
+136,1,29,Outer race,7,RMS midpoint,0.9398518199661573,True,True
+136,1,30,Outer race,7,RMS midpoint,0.9267647857316325,True,True
+136,1,31,Outer race,7,RMS midpoint,1.0008309834542695,True,True
+136,1,32,Outer race,7,RMS midpoint,0.9390331975254506,True,True
+136,1,33,Outer race,7,RMS midpoint,0.8785154933933652,True,True
+136,1,34,Outer race,7,RMS midpoint,0.9755266710511824,True,True
+136,1,35,Outer race,7,RMS midpoint,0.9891729659782907,True,True
+136,1,36,Outer race,7,RMS midpoint,0.9562471643760174,True,True
+136,1,37,Outer race,7,RMS midpoint,0.930705856197764,True,True
+136,1,38,Outer race,7,RMS midpoint,0.9214242017555855,True,True
+136,1,39,Outer race,7,RMS midpoint,0.9928124115055431,True,True
+98,1,20,Healthy,0,Isolation Forest,-0.0012984845635414,False,False
+98,1,21,Healthy,0,Isolation Forest,-0.0362967411776196,False,False
+98,1,22,Healthy,0,Isolation Forest,-0.0518600460120907,False,False
+98,1,23,Healthy,0,Isolation Forest,-0.0172463096872363,False,False
+98,1,24,Healthy,0,Isolation Forest,-0.0475199937226344,False,False
+98,1,25,Healthy,0,Isolation Forest,0.0025615692297545,True,False
+98,1,26,Healthy,0,Isolation Forest,0.0596415472145672,True,False
+98,1,27,Healthy,0,Isolation Forest,0.0080710106302717,True,False
+98,1,28,Healthy,0,Isolation Forest,0.0133450615104337,True,False
+98,1,29,Healthy,0,Isolation Forest,0.0006581510943731,True,False
+98,1,30,Healthy,0,Isolation Forest,-0.0138028414764629,False,False
+98,1,31,Healthy,0,Isolation Forest,-0.0033300326826261,False,False
+98,1,32,Healthy,0,Isolation Forest,-0.0202254962941215,False,False
+98,1,33,Healthy,0,Isolation Forest,0.0044181161888759,True,False
+98,1,34,Healthy,0,Isolation Forest,0.0066564519942404,True,False
+98,1,35,Healthy,0,Isolation Forest,-0.0049966878889099,False,False
+98,1,36,Healthy,0,Isolation Forest,-0.0326599499711509,False,False
+98,1,37,Healthy,0,Isolation Forest,-0.0140189842078348,False,False
+98,1,38,Healthy,0,Isolation Forest,0.0095055850451938,True,False
+98,1,39,Healthy,0,Isolation Forest,-0.0216005752889805,False,False
+110,1,20,Inner race,7,Isolation Forest,0.1408725589568799,True,True
+110,1,21,Inner race,7,Isolation Forest,0.1453221362782742,True,True
+110,1,22,Inner race,7,Isolation Forest,0.1404605281686004,True,True
+110,1,23,Inner race,7,Isolation Forest,0.1496590600241507,True,True
+110,1,24,Inner race,7,Isolation Forest,0.1406151515339357,True,True
+110,1,25,Inner race,7,Isolation Forest,0.1368430711313292,True,True
+110,1,26,Inner race,7,Isolation Forest,0.1403076196643056,True,True
+110,1,27,Inner race,7,Isolation Forest,0.1523508415640793,True,True
+110,1,28,Inner race,7,Isolation Forest,0.1434033279600679,True,True
+110,1,29,Inner race,7,Isolation Forest,0.1404196060139558,True,True
+110,1,30,Inner race,7,Isolation Forest,0.1554846771206112,True,True
+110,1,31,Inner race,7,Isolation Forest,0.1554846771206112,True,True
+110,1,32,Inner race,7,Isolation Forest,0.1519927584084461,True,True
+110,1,33,Inner race,7,Isolation Forest,0.1367851551949241,True,True
+110,1,34,Inner race,7,Isolation Forest,0.1611826305747674,True,True
+110,1,35,Inner race,7,Isolation Forest,0.1525495745210269,True,True
+110,1,36,Inner race,7,Isolation Forest,0.1376633805745486,True,True
+110,1,37,Inner race,7,Isolation Forest,0.1688384368510368,True,True
+110,1,38,Inner race,7,Isolation Forest,0.1406971160631598,True,True
+110,1,39,Inner race,7,Isolation Forest,0.1480894406167995,True,True
+123,1,20,Ball,7,Isolation Forest,0.1192045089095936,True,True
+123,1,21,Ball,7,Isolation Forest,0.1010574013048566,True,True
+123,1,22,Ball,7,Isolation Forest,0.0742689904737214,True,True
+123,1,23,Ball,7,Isolation Forest,0.1038457600142109,True,True
+123,1,24,Ball,7,Isolation Forest,0.0715045816319839,True,True
+123,1,25,Ball,7,Isolation Forest,0.1006748093199623,True,True
+123,1,26,Ball,7,Isolation Forest,0.0839573847656425,True,True
+123,1,27,Ball,7,Isolation Forest,0.1274328302251498,True,True
+123,1,28,Ball,7,Isolation Forest,0.0743127618941568,True,True
+123,1,29,Ball,7,Isolation Forest,0.1301217296683352,True,True
+123,1,30,Ball,7,Isolation Forest,0.0747426268715498,True,True
+123,1,31,Ball,7,Isolation Forest,0.0819003669811613,True,True
+123,1,32,Ball,7,Isolation Forest,0.0972656659848406,True,True
+123,1,33,Ball,7,Isolation Forest,0.1013933366681059,True,True
+123,1,34,Ball,7,Isolation Forest,0.0966084422866735,True,True
+123,1,35,Ball,7,Isolation Forest,0.0898846650451461,True,True
+123,1,36,Ball,7,Isolation Forest,0.060555863890498,True,True
+123,1,37,Ball,7,Isolation Forest,0.0757777282527374,True,True
+123,1,38,Ball,7,Isolation Forest,0.1029599053625139,True,True
+123,1,39,Ball,7,Isolation Forest,0.095655373798261,True,True
+136,1,20,Outer race,7,Isolation Forest,0.1415902198506959,True,True
+136,1,21,Outer race,7,Isolation Forest,0.1628891080097526,True,True
+136,1,22,Outer race,7,Isolation Forest,0.1554143086402488,True,True
+136,1,23,Outer race,7,Isolation Forest,0.151964402136602,True,True
+136,1,24,Outer race,7,Isolation Forest,0.1513011231032969,True,True
+136,1,25,Outer race,7,Isolation Forest,0.1594757423655732,True,True
+136,1,26,Outer race,7,Isolation Forest,0.15188173074526,True,True
+136,1,27,Outer race,7,Isolation Forest,0.1527125699936964,True,True
+136,1,28,Outer race,7,Isolation Forest,0.1602318668660557,True,True
+136,1,29,Outer race,7,Isolation Forest,0.1495726617877417,True,True
+136,1,30,Outer race,7,Isolation Forest,0.1539408588164753,True,True
+136,1,31,Outer race,7,Isolation Forest,0.1557695628841812,True,True
+136,1,32,Outer race,7,Isolation Forest,0.153160301286415,True,True
+136,1,33,Outer race,7,Isolation Forest,0.1492327625380809,True,True
+136,1,34,Outer race,7,Isolation Forest,0.1528169548853586,True,True
+136,1,35,Outer race,7,Isolation Forest,0.1528997357568056,True,True
+136,1,36,Outer race,7,Isolation Forest,0.1493203675691007,True,True
+136,1,37,Outer race,7,Isolation Forest,0.1460766557425389,True,True
+136,1,38,Outer race,7,Isolation Forest,0.1613675556643908,True,True
+136,1,39,Outer race,7,Isolation Forest,0.1539408588164753,True,True
+98,1,20,Healthy,0,One-Class SVM,0.7366742507802467,True,False
+98,1,21,Healthy,0,One-Class SVM,0.6718091741616183,True,False
+98,1,22,Healthy,0,One-Class SVM,0.6618087884173605,True,False
+98,1,23,Healthy,0,One-Class SVM,0.7908340385258297,True,False
+98,1,24,Healthy,0,One-Class SVM,0.761663514142702,True,False
+98,1,25,Healthy,0,One-Class SVM,0.8449397018114624,True,False
+98,1,26,Healthy,0,One-Class SVM,0.6504069129715541,True,False
+98,1,27,Healthy,0,One-Class SVM,0.7140235036667231,True,False
+98,1,28,Healthy,0,One-Class SVM,0.7522529738983228,True,False
+98,1,29,Healthy,0,One-Class SVM,0.8783883875420333,True,False
+98,1,30,Healthy,0,One-Class SVM,0.7331298612333581,True,False
+98,1,31,Healthy,0,One-Class SVM,0.577652285490041,True,False
+98,1,32,Healthy,0,One-Class SVM,0.6581018023701619,True,False
+98,1,33,Healthy,0,One-Class SVM,0.7676181712471892,True,False
+98,1,34,Healthy,0,One-Class SVM,0.8577554421750523,True,False
+98,1,35,Healthy,0,One-Class SVM,0.7614042152738436,True,False
+98,1,36,Healthy,0,One-Class SVM,0.0976836565767843,True,False
+98,1,37,Healthy,0,One-Class SVM,0.1829973460295849,True,False
+98,1,38,Healthy,0,One-Class SVM,0.7816165317829352,True,False
+98,1,39,Healthy,0,One-Class SVM,0.702963965637033,True,False
+110,1,20,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,21,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,22,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,23,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,24,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,25,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,26,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,27,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,28,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,29,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,30,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,31,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,32,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,33,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,34,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,35,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,36,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,37,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,38,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+110,1,39,Inner race,7,One-Class SVM,0.9974299859758602,True,True
+123,1,20,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,21,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,22,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,23,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,24,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,25,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,26,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,27,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,28,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,29,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,30,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,31,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,32,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,33,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,34,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,35,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,36,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,37,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,38,Ball,7,One-Class SVM,0.9974299859758602,True,True
+123,1,39,Ball,7,One-Class SVM,0.9974299859758602,True,True
+136,1,20,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,21,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,22,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,23,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,24,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,25,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,26,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,27,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,28,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,29,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,30,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,31,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,32,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,33,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,34,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,35,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,36,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,37,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,38,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+136,1,39,Outer race,7,One-Class SVM,0.9974299859758602,True,True
+99,2,20,Healthy,0,Local MAD 5,-2.0750202076456095,False,False
+99,2,21,Healthy,0,Local MAD 5,-6.988609536608786,False,False
+99,2,22,Healthy,0,Local MAD 5,-8.08461682617149,False,False
+99,2,23,Healthy,0,Local MAD 5,-6.259361150199015,False,False
+99,2,24,Healthy,0,Local MAD 5,-5.313801957287636,False,False
+99,2,25,Healthy,0,Local MAD 5,-3.462056932164205,False,False
+99,2,26,Healthy,0,Local MAD 5,-8.181728340113073,False,False
+99,2,27,Healthy,0,Local MAD 5,-4.593957555161479,False,False
+99,2,28,Healthy,0,Local MAD 5,-4.0064203890902395,False,False
+99,2,29,Healthy,0,Local MAD 5,-6.580557501213868,False,False
+99,2,30,Healthy,0,Local MAD 5,-5.097941497918288,False,False
+99,2,31,Healthy,0,Local MAD 5,-3.3348089664568805,False,False
+99,2,32,Healthy,0,Local MAD 5,-1.741873853447395,False,False
+99,2,33,Healthy,0,Local MAD 5,-4.185738983546459,False,False
+99,2,34,Healthy,0,Local MAD 5,-8.077799052001762,False,False
+99,2,35,Healthy,0,Local MAD 5,-7.79271162945806,False,False
+99,2,36,Healthy,0,Local MAD 5,-5.185236828149308,False,False
+99,2,37,Healthy,0,Local MAD 5,-9.587406463773338,False,False
+99,2,38,Healthy,0,Local MAD 5,-2.5428302162232974,False,False
+99,2,39,Healthy,0,Local MAD 5,-1.2669873148432118,False,False
+111,2,20,Inner race,7,Local MAD 5,464.6005795494521,True,True
+111,2,21,Inner race,7,Local MAD 5,455.8068164156781,True,True
+111,2,22,Inner race,7,Local MAD 5,460.3500204117014,True,True
+111,2,23,Inner race,7,Local MAD 5,465.781605233733,True,True
+111,2,24,Inner race,7,Local MAD 5,467.1746109041001,True,True
+111,2,25,Inner race,7,Local MAD 5,465.9545595512053,True,True
+111,2,26,Inner race,7,Local MAD 5,471.895638584742,True,True
+111,2,27,Inner race,7,Local MAD 5,474.21839557566204,True,True
+111,2,28,Inner race,7,Local MAD 5,464.1416540848038,True,True
+111,2,29,Inner race,7,Local MAD 5,461.00711840687643,True,True
+111,2,30,Inner race,7,Local MAD 5,470.4960314671911,True,True
+111,2,31,Inner race,7,Local MAD 5,471.42783070358183,True,True
+111,2,32,Inner race,7,Local MAD 5,457.3334847902683,True,True
+111,2,33,Inner race,7,Local MAD 5,475.7210713975911,True,True
+111,2,34,Inner race,7,Local MAD 5,470.0182119582763,True,True
+111,2,35,Inner race,7,Local MAD 5,460.57347566241293,True,True
+111,2,36,Inner race,7,Local MAD 5,466.02969308247305,True,True
+111,2,37,Inner race,7,Local MAD 5,483.237989923464,True,True
+111,2,38,Inner race,7,Local MAD 5,457.7398158524299,True,True
+111,2,39,Inner race,7,Local MAD 5,463.5530776923531,True,True
+124,2,20,Ball,7,Local MAD 5,195.77568468338754,True,True
+124,2,21,Ball,7,Local MAD 5,163.8517860178808,True,True
+124,2,22,Ball,7,Local MAD 5,153.44597061531735,True,True
+124,2,23,Ball,7,Local MAD 5,189.29811587708022,True,True
+124,2,24,Ball,7,Local MAD 5,194.19535855296007,True,True
+124,2,25,Ball,7,Local MAD 5,177.02118987006588,True,True
+124,2,26,Ball,7,Local MAD 5,151.64048921620068,True,True
+124,2,27,Ball,7,Local MAD 5,185.98134689372702,True,True
+124,2,28,Ball,7,Local MAD 5,180.78230018820537,True,True
+124,2,29,Ball,7,Local MAD 5,174.7100417876483,True,True
+124,2,30,Ball,7,Local MAD 5,157.65239998540417,True,True
+124,2,31,Ball,7,Local MAD 5,194.39270974223538,True,True
+124,2,32,Ball,7,Local MAD 5,187.47341989969541,True,True
+124,2,33,Ball,7,Local MAD 5,176.7448070658867,True,True
+124,2,34,Ball,7,Local MAD 5,163.42760462350935,True,True
+124,2,35,Ball,7,Local MAD 5,158.54913677106205,True,True
+124,2,36,Ball,7,Local MAD 5,161.54151370457555,True,True
+124,2,37,Ball,7,Local MAD 5,152.66059904400484,True,True
+124,2,38,Ball,7,Local MAD 5,193.44859381783257,True,True
+124,2,39,Ball,7,Local MAD 5,157.9797754140548,True,True
+137,2,20,Outer race,7,Local MAD 5,2092.248154984099,True,True
+137,2,21,Outer race,7,Local MAD 5,2148.1100799509672,True,True
+137,2,22,Outer race,7,Local MAD 5,2029.0459884533814,True,True
+137,2,23,Outer race,7,Local MAD 5,2064.616687533067,True,True
+137,2,24,Outer race,7,Local MAD 5,2101.1711523173267,True,True
+137,2,25,Outer race,7,Local MAD 5,2143.977937213169,True,True
+137,2,26,Outer race,7,Local MAD 5,2107.7020336571964,True,True
+137,2,27,Outer race,7,Local MAD 5,2113.8304262164556,True,True
+137,2,28,Outer race,7,Local MAD 5,2121.58909424375,True,True
+137,2,29,Outer race,7,Local MAD 5,2053.554292986707,True,True
+137,2,30,Outer race,7,Local MAD 5,2055.1415237404385,True,True
+137,2,31,Outer race,7,Local MAD 5,2185.6375051194664,True,True
+137,2,32,Outer race,7,Local MAD 5,2052.6008522555326,True,True
+137,2,33,Outer race,7,Local MAD 5,2176.354807626033,True,True
+137,2,34,Outer race,7,Local MAD 5,2100.5861762224554,True,True
+137,2,35,Outer race,7,Local MAD 5,2095.685468356095,True,True
+137,2,36,Outer race,7,Local MAD 5,2021.6497213933062,True,True
+137,2,37,Outer race,7,Local MAD 5,2094.911415024512,True,True
+137,2,38,Outer race,7,Local MAD 5,2151.3464906525383,True,True
+137,2,39,Outer race,7,Local MAD 5,2053.9344387140313,True,True
+99,2,20,Healthy,0,RMS midpoint,-0.038300406914921606,False,False
+99,2,21,Healthy,0,RMS midpoint,-0.04053804515207714,False,False
+99,2,22,Healthy,0,RMS midpoint,-0.041037164564615466,False,False
+99,2,23,Healthy,0,RMS midpoint,-0.04020594697199606,False,False
+99,2,24,Healthy,0,RMS midpoint,-0.039775341305974946,False,False
+99,2,25,Healthy,0,RMS midpoint,-0.038932060519513076,False,False
+99,2,26,Healthy,0,RMS midpoint,-0.041081388943641786,False,False
+99,2,27,Healthy,0,RMS midpoint,-0.039447525680540954,False,False
+99,2,28,Healthy,0,RMS midpoint,-0.039179962491895634,False,False
+99,2,29,Healthy,0,RMS midpoint,-0.04035221911412018,False,False
+99,2,30,Healthy,0,RMS midpoint,-0.03967703890717095,False,False
+99,2,31,Healthy,0,RMS midpoint,-0.03887411206379078,False,False
+99,2,32,Healthy,0,RMS midpoint,-0.0381486927665029,False,False
+99,2,33,Healthy,0,RMS midpoint,-0.039261623802339926,False,False
+99,2,34,Healthy,0,RMS midpoint,-0.04103405976461019,False,False
+99,2,35,Healthy,0,RMS midpoint,-0.04090423155250145,False,False
+99,2,36,Healthy,0,RMS midpoint,-0.03971679301679884,False,False
+99,2,37,Healthy,0,RMS midpoint,-0.04172153180216166,False,False
+99,2,38,Healthy,0,RMS midpoint,-0.038513446608073654,False,False
+99,2,39,Healthy,0,RMS midpoint,-0.0379324304364731,False,False
+111,2,20,Inner race,7,RMS midpoint,0.17422267884819434,True,True
+111,2,21,Inner race,7,RMS midpoint,0.1702180176282113,True,True
+111,2,22,Inner race,7,RMS midpoint,0.17228698316441834,True,True
+111,2,23,Inner race,7,RMS midpoint,0.17476051545872104,True,True
+111,2,24,Inner race,7,RMS midpoint,0.1753948873086871,True,True
+111,2,25,Inner race,7,RMS midpoint,0.17483927849082384,True,True
+111,2,26,Inner race,7,RMS midpoint,0.17754483337654522,True,True
+111,2,27,Inner race,7,RMS midpoint,0.17860261202073643,True,True
+111,2,28,Inner race,7,RMS midpoint,0.1740136851576455,True,True
+111,2,29,Inner race,7,RMS midpoint,0.17258622420820988,True,True
+111,2,30,Inner race,7,RMS midpoint,0.1769074552414279,True,True
+111,2,31,Inner race,7,RMS midpoint,0.17733179465221463,True,True
+111,2,32,Inner race,7,RMS midpoint,0.1709132591923165,True,True
+111,2,33,Inner race,7,RMS midpoint,0.17928692742686483,True,True
+111,2,34,Inner race,7,RMS midpoint,0.17668985724289263,True,True
+111,2,35,Inner race,7,RMS midpoint,0.1723887442152123,True,True
+111,2,36,Inner race,7,RMS midpoint,0.17487349414280481,True,True
+111,2,37,Inner race,7,RMS midpoint,0.18271011630020625,True,True
+111,2,38,Inner race,7,RMS midpoint,0.1710983015026857,True,True
+111,2,39,Inner race,7,RMS midpoint,0.17374564870749457,True,True
+124,2,20,Ball,7,RMS midpoint,0.05180038761073105,True,True
+124,2,21,Ball,7,RMS midpoint,0.0372623113592325,True,True
+124,2,22,Ball,7,RMS midpoint,0.03252352492946156,True,True
+124,2,23,Ball,7,RMS midpoint,0.048850516411817146,True,True
+124,2,24,Ball,7,RMS midpoint,0.05108071041756873,True,True
+124,2,25,Ball,7,RMS midpoint,0.04325963015152376,True,True
+124,2,26,Ball,7,RMS midpoint,0.03170131250089683,True,True
+124,2,27,Ball,7,RMS midpoint,0.04734006679869723,True,True
+124,2,28,Ball,7,RMS midpoint,0.04497243187315339,True,True
+124,2,29,Ball,7,RMS midpoint,0.042207138179827464,True,True
+124,2,30,Ball,7,RMS midpoint,0.03443912400993793,True,True
+124,2,31,Ball,7,RMS midpoint,0.05117058373373448,True,True
+124,2,32,Ball,7,RMS midpoint,0.048019553704756385,True,True
+124,2,33,Ball,7,RMS midpoint,0.04313376600429472,True,True
+124,2,34,Ball,7,RMS midpoint,0.03706914004515041,True,True
+124,2,35,Ball,7,RMS midpoint,0.034847496054468435,True,True
+124,2,36,Ball,7,RMS midpoint,0.03621021821094644,True,True
+124,2,37,Ball,7,RMS midpoint,0.03216586836911678,True,True
+124,2,38,Ball,7,RMS midpoint,0.050740635329154044,True,True
+124,2,39,Ball,7,RMS midpoint,0.034588210091010235,True,True
+137,2,20,Outer race,7,RMS midpoint,0.9154499584537084,True,True
+137,2,21,Outer race,7,RMS midpoint,0.9408893614925768,True,True
+137,2,22,Outer race,7,RMS midpoint,0.8866678248580935,True,True
+137,2,23,Outer race,7,RMS midpoint,0.9028666463415838,True,True
+137,2,24,Outer race,7,RMS midpoint,0.9195134726560807,True,True
+137,2,25,Outer race,7,RMS midpoint,0.939007592388069,True,True
+137,2,26,Outer race,7,RMS midpoint,0.9224876222705543,True,True
+137,2,27,Outer race,7,RMS midpoint,0.9252784793415891,True,True
+137,2,28,Outer race,7,RMS midpoint,0.9288117604289878,True,True
+137,2,29,Outer race,7,RMS midpoint,0.897828855151847,True,True
+137,2,30,Outer race,7,RMS midpoint,0.8985516766959274,True,True
+137,2,31,Outer race,7,RMS midpoint,0.9579792719179452,True,True
+137,2,32,Outer race,7,RMS midpoint,0.8973946602498917,True,True
+137,2,33,Outer race,7,RMS midpoint,0.9537519510197949,True,True
+137,2,34,Outer race,7,RMS midpoint,0.9192470757738687,True,True
+137,2,35,Outer race,7,RMS midpoint,0.9170153037276665,True,True
+137,2,36,Outer race,7,RMS midpoint,0.8832995804083014,True,True
+137,2,37,Outer race,7,RMS midpoint,0.9166628014698692,True,True
+137,2,38,Outer race,7,RMS midpoint,0.9423632161133297,True,True
+137,2,39,Outer race,7,RMS midpoint,0.8980019727158521,True,True
+99,2,20,Healthy,0,Isolation Forest,0.0532698233039089,True,False
+99,2,21,Healthy,0,Isolation Forest,-0.0534714645976963,False,False
+99,2,22,Healthy,0,Isolation Forest,-0.0052682962900492,False,False
+99,2,23,Healthy,0,Isolation Forest,0.0178608690814111,True,False
+99,2,24,Healthy,0,Isolation Forest,-0.0191332851197441,False,False
+99,2,25,Healthy,0,Isolation Forest,-0.0612197923831908,False,False
+99,2,26,Healthy,0,Isolation Forest,-0.0062416253677031,False,False
+99,2,27,Healthy,0,Isolation Forest,-0.0647433407343667,False,False
+99,2,28,Healthy,0,Isolation Forest,-0.0372946855378216,False,False
+99,2,29,Healthy,0,Isolation Forest,-0.0345457516949716,False,False
+99,2,30,Healthy,0,Isolation Forest,-0.0146653882209086,False,False
+99,2,31,Healthy,0,Isolation Forest,-0.0590834628670813,False,False
+99,2,32,Healthy,0,Isolation Forest,-0.0868751260317868,False,False
+99,2,33,Healthy,0,Isolation Forest,-0.0761539856461138,False,False
+99,2,34,Healthy,0,Isolation Forest,0.0205528488101114,True,False
+99,2,35,Healthy,0,Isolation Forest,0.0293594626509327,True,False
+99,2,36,Healthy,0,Isolation Forest,-0.0332134330387663,False,False
+99,2,37,Healthy,0,Isolation Forest,0.003452708539968,True,False
+99,2,38,Healthy,0,Isolation Forest,-0.005639656031656,False,False
+99,2,39,Healthy,0,Isolation Forest,0.0591852414201877,True,False
+111,2,20,Inner race,7,Isolation Forest,0.1649132432310504,True,True
+111,2,21,Inner race,7,Isolation Forest,0.1740071624122816,True,True
+111,2,22,Inner race,7,Isolation Forest,0.1598862518300279,True,True
+111,2,23,Inner race,7,Isolation Forest,0.1645414128919983,True,True
+111,2,24,Inner race,7,Isolation Forest,0.1704036029601787,True,True
+111,2,25,Inner race,7,Isolation Forest,0.1680069924504817,True,True
+111,2,26,Inner race,7,Isolation Forest,0.1711536702479623,True,True
+111,2,27,Inner race,7,Isolation Forest,0.1636511081216338,True,True
+111,2,28,Inner race,7,Isolation Forest,0.1649408304901981,True,True
+111,2,29,Inner race,7,Isolation Forest,0.1709660789712768,True,True
+111,2,30,Inner race,7,Isolation Forest,0.1631357126369891,True,True
+111,2,31,Inner race,7,Isolation Forest,0.1654713579313178,True,True
+111,2,32,Inner race,7,Isolation Forest,0.1709660789712768,True,True
+111,2,33,Inner race,7,Isolation Forest,0.1635176707821034,True,True
+111,2,34,Inner race,7,Isolation Forest,0.1644435892386039,True,True
+111,2,35,Inner race,7,Isolation Forest,0.1702162101856825,True,True
+111,2,36,Inner race,7,Isolation Forest,0.1710972975195898,True,True
+111,2,37,Inner race,7,Isolation Forest,0.1675130026773613,True,True
+111,2,38,Inner race,7,Isolation Forest,0.1663939765351278,True,True
+111,2,39,Inner race,7,Isolation Forest,0.1645414128919983,True,True
+124,2,20,Ball,7,Isolation Forest,0.0692636000786158,True,True
+124,2,21,Ball,7,Isolation Forest,0.0591409351434824,True,True
+124,2,22,Ball,7,Isolation Forest,0.0999909230847081,True,True
+124,2,23,Ball,7,Isolation Forest,0.0977851349725974,True,True
+124,2,24,Ball,7,Isolation Forest,0.0723796173830365,True,True
+124,2,25,Ball,7,Isolation Forest,0.0791239059009057,True,True
+124,2,26,Ball,7,Isolation Forest,0.0847899069560927,True,True
+124,2,27,Ball,7,Isolation Forest,0.0956989533374619,True,True
+124,2,28,Ball,7,Isolation Forest,0.0704201075027481,True,True
+124,2,29,Ball,7,Isolation Forest,0.0550398501309836,True,True
+124,2,30,Ball,7,Isolation Forest,0.0760977872839062,True,True
+124,2,31,Ball,7,Isolation Forest,0.0789145784929471,True,True
+124,2,32,Ball,7,Isolation Forest,0.0682070122820047,True,True
+124,2,33,Ball,7,Isolation Forest,0.0987380357754259,True,True
+124,2,34,Ball,7,Isolation Forest,0.0901571654595861,True,True
+124,2,35,Ball,7,Isolation Forest,0.1010307691600083,True,True
+124,2,36,Ball,7,Isolation Forest,0.10157297938892,True,True
+124,2,37,Ball,7,Isolation Forest,0.0831289128263093,True,True
+124,2,38,Ball,7,Isolation Forest,0.0653038496786944,True,True
+124,2,39,Ball,7,Isolation Forest,0.1117165436792505,True,True
+137,2,20,Outer race,7,Isolation Forest,0.17965263320709,True,True
+137,2,21,Outer race,7,Isolation Forest,0.1711401132281892,True,True
+137,2,22,Outer race,7,Isolation Forest,0.1712965053743487,True,True
+137,2,23,Outer race,7,Isolation Forest,0.1772166910181957,True,True
+137,2,24,Outer race,7,Isolation Forest,0.1597543549262482,True,True
+137,2,25,Outer race,7,Isolation Forest,0.1642208671488874,True,True
+137,2,26,Outer race,7,Isolation Forest,0.1599456175443577,True,True
+137,2,27,Outer race,7,Isolation Forest,0.1709484957055395,True,True
+137,2,28,Outer race,7,Isolation Forest,0.1730577370412572,True,True
+137,2,29,Outer race,7,Isolation Forest,0.1761117625056802,True,True
+137,2,30,Outer race,7,Isolation Forest,0.1593043527851066,True,True
+137,2,31,Outer race,7,Isolation Forest,0.1628007108392807,True,True
+137,2,32,Outer race,7,Isolation Forest,0.17965263320709,True,True
+137,2,33,Outer race,7,Isolation Forest,0.1570932809415568,True,True
+137,2,34,Outer race,7,Isolation Forest,0.1701436828456208,True,True
+137,2,35,Outer race,7,Isolation Forest,0.1767725361908815,True,True
+137,2,36,Outer race,7,Isolation Forest,0.1678894791439971,True,True
+137,2,37,Outer race,7,Isolation Forest,0.1670503663206901,True,True
+137,2,38,Outer race,7,Isolation Forest,0.1718909606896003,True,True
+137,2,39,Outer race,7,Isolation Forest,0.1770274951882703,True,True
+99,2,20,Healthy,0,One-Class SVM,0.8163436160874424,True,False
+99,2,21,Healthy,0,One-Class SVM,-0.1590069929136948,False,False
+99,2,22,Healthy,0,One-Class SVM,0.0698889435570881,True,False
+99,2,23,Healthy,0,One-Class SVM,0.1266073645567609,True,False
+99,2,24,Healthy,0,One-Class SVM,-0.0855518948831601,False,False
+99,2,25,Healthy,0,One-Class SVM,-0.1040101097988213,False,False
+99,2,26,Healthy,0,One-Class SVM,0.0159301872119553,True,False
+99,2,27,Healthy,0,One-Class SVM,-0.0619456166912808,False,False
+99,2,28,Healthy,0,One-Class SVM,0.0092311778337722,True,False
+99,2,29,Healthy,0,One-Class SVM,-0.1022408852095546,False,False
+99,2,30,Healthy,0,One-Class SVM,0.007791512927894,True,False
+99,2,31,Healthy,0,One-Class SVM,-0.0647675694458691,False,False
+99,2,32,Healthy,0,One-Class SVM,-0.2380136393171952,False,False
+99,2,33,Healthy,0,One-Class SVM,-0.1456449136033852,False,False
+99,2,34,Healthy,0,One-Class SVM,0.0478960665833918,True,False
+99,2,35,Healthy,0,One-Class SVM,0.0985739980393975,True,False
+99,2,36,Healthy,0,One-Class SVM,-0.120198880328342,False,False
+99,2,37,Healthy,0,One-Class SVM,-0.0044459095343888,False,False
+99,2,38,Healthy,0,One-Class SVM,0.0484148994784392,True,False
+99,2,39,Healthy,0,One-Class SVM,0.4970184484525192,True,False
+111,2,20,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,21,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,22,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,23,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,24,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,25,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,26,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,27,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,28,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,29,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,30,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,31,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,32,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,33,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,34,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,35,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,36,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,37,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,38,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+111,2,39,Inner race,7,One-Class SVM,0.9147047427996768,True,True
+124,2,20,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,21,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,22,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,23,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,24,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,25,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,26,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,27,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,28,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,29,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,30,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,31,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,32,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,33,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,34,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,35,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,36,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,37,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,38,Ball,7,One-Class SVM,0.9147047427996768,True,True
+124,2,39,Ball,7,One-Class SVM,0.9147047427996768,True,True
+137,2,20,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,21,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,22,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,23,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,24,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,25,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,26,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,27,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,28,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,29,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,30,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,31,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,32,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,33,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,34,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,35,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,36,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,37,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,38,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+137,2,39,Outer race,7,One-Class SVM,0.9147047427996768,True,True
+100,3,20,Healthy,0,Local MAD 5,-5.055562364318559,False,False
+100,3,21,Healthy,0,Local MAD 5,-6.3088189153336725,False,False
+100,3,22,Healthy,0,Local MAD 5,-4.009484596666714,False,False
+100,3,23,Healthy,0,Local MAD 5,-6.955877120133909,False,False
+100,3,24,Healthy,0,Local MAD 5,-6.669694451381343,False,False
+100,3,25,Healthy,0,Local MAD 5,-5.039552563949639,False,False
+100,3,26,Healthy,0,Local MAD 5,-5.480030317458847,False,False
+100,3,27,Healthy,0,Local MAD 5,-5.2467353649025625,False,False
+100,3,28,Healthy,0,Local MAD 5,-5.671511420603448,False,False
+100,3,29,Healthy,0,Local MAD 5,-6.012834897587451,False,False
+100,3,30,Healthy,0,Local MAD 5,-4.77894573894305,False,False
+100,3,31,Healthy,0,Local MAD 5,-5.968821360251729,False,False
+100,3,32,Healthy,0,Local MAD 5,-5.435358718512727,False,False
+100,3,33,Healthy,0,Local MAD 5,-6.364643018856092,False,False
+100,3,34,Healthy,0,Local MAD 5,-5.000425422902348,False,False
+100,3,35,Healthy,0,Local MAD 5,-6.340977895359163,False,False
+100,3,36,Healthy,0,Local MAD 5,-4.684692459048851,False,False
+100,3,37,Healthy,0,Local MAD 5,-4.863473667405936,False,False
+100,3,38,Healthy,0,Local MAD 5,-4.964425149267282,False,False
+100,3,39,Healthy,0,Local MAD 5,-6.5000761564597145,False,False
+112,3,20,Inner race,7,Local MAD 5,156.91069831674753,True,True
+112,3,21,Inner race,7,Local MAD 5,154.83796420554438,True,True
+112,3,22,Inner race,7,Local MAD 5,155.40659778299678,True,True
+112,3,23,Inner race,7,Local MAD 5,156.10499451754885,True,True
+112,3,24,Inner race,7,Local MAD 5,155.30093144757075,True,True
+112,3,25,Inner race,7,Local MAD 5,158.52659851994048,True,True
+112,3,26,Inner race,7,Local MAD 5,158.29966667176646,True,True
+112,3,27,Inner race,7,Local MAD 5,153.1214846974448,True,True
+112,3,28,Inner race,7,Local MAD 5,156.01765581219874,True,True
+112,3,29,Inner race,7,Local MAD 5,152.91201706077803,True,True
+112,3,30,Inner race,7,Local MAD 5,158.55939045921252,True,True
+112,3,31,Inner race,7,Local MAD 5,160.56717792697773,True,True
+112,3,32,Inner race,7,Local MAD 5,154.19651340217283,True,True
+112,3,33,Inner race,7,Local MAD 5,155.4872409528253,True,True
+112,3,34,Inner race,7,Local MAD 5,156.349031113078,True,True
+112,3,35,Inner race,7,Local MAD 5,157.29662053713415,True,True
+112,3,36,Inner race,7,Local MAD 5,154.80819788623512,True,True
+112,3,37,Inner race,7,Local MAD 5,160.41032972020133,True,True
+112,3,38,Inner race,7,Local MAD 5,156.66129676933141,True,True
+112,3,39,Inner race,7,Local MAD 5,151.28682530814953,True,True
+125,3,20,Ball,7,Local MAD 5,52.187346483743866,True,True
+125,3,21,Ball,7,Local MAD 5,50.84849071823576,True,True
+125,3,22,Ball,7,Local MAD 5,53.394810258173976,True,True
+125,3,23,Ball,7,Local MAD 5,57.39042524553344,True,True
+125,3,24,Ball,7,Local MAD 5,54.22409362214389,True,True
+125,3,25,Ball,7,Local MAD 5,54.30831053647969,True,True
+125,3,26,Ball,7,Local MAD 5,46.29422837643891,True,True
+125,3,27,Ball,7,Local MAD 5,51.327277995055056,True,True
+125,3,28,Ball,7,Local MAD 5,51.7036372806545,True,True
+125,3,29,Ball,7,Local MAD 5,49.12047884633267,True,True
+125,3,30,Ball,7,Local MAD 5,51.10683417329213,True,True
+125,3,31,Ball,7,Local MAD 5,44.91629452048058,True,True
+125,3,32,Ball,7,Local MAD 5,51.816060898686544,True,True
+125,3,33,Ball,7,Local MAD 5,50.21478051616039,True,True
+125,3,34,Ball,7,Local MAD 5,50.61945945190119,True,True
+125,3,35,Ball,7,Local MAD 5,48.85661388967996,True,True
+125,3,36,Ball,7,Local MAD 5,47.66834909482752,True,True
+125,3,37,Ball,7,Local MAD 5,48.98946223360553,True,True
+125,3,38,Ball,7,Local MAD 5,50.30636593358091,True,True
+125,3,39,Ball,7,Local MAD 5,52.83826242284242,True,True
+138,3,20,Outer race,7,Local MAD 5,682.9322941600971,True,True
+138,3,21,Outer race,7,Local MAD 5,687.389215891035,True,True
+138,3,22,Outer race,7,Local MAD 5,695.4462209753035,True,True
+138,3,23,Outer race,7,Local MAD 5,706.4574440512982,True,True
+138,3,24,Outer race,7,Local MAD 5,683.2299550173715,True,True
+138,3,25,Outer race,7,Local MAD 5,693.98424307278,True,True
+138,3,26,Outer race,7,Local MAD 5,697.1268150774417,True,True
+138,3,27,Outer race,7,Local MAD 5,699.8515821699635,True,True
+138,3,28,Outer race,7,Local MAD 5,673.6862028736124,True,True
+138,3,29,Outer race,7,Local MAD 5,724.1493504239899,True,True
+138,3,30,Outer race,7,Local MAD 5,683.6524841028181,True,True
+138,3,31,Outer race,7,Local MAD 5,683.03846281166,True,True
+138,3,32,Outer race,7,Local MAD 5,701.8063785262178,True,True
+138,3,33,Outer race,7,Local MAD 5,698.9562626357721,True,True
+138,3,34,Outer race,7,Local MAD 5,689.3413164915036,True,True
+138,3,35,Outer race,7,Local MAD 5,673.4001844046287,True,True
+138,3,36,Outer race,7,Local MAD 5,739.5363607356485,True,True
+138,3,37,Outer race,7,Local MAD 5,673.5522723190583,True,True
+138,3,38,Outer race,7,Local MAD 5,704.9532741173176,True,True
+138,3,39,Outer race,7,Local MAD 5,715.713794065269,True,True
+100,3,20,Healthy,0,RMS midpoint,-0.0379545814723352,False,False
+100,3,21,Healthy,0,RMS midpoint,-0.03961673662233417,False,False
+100,3,22,Healthy,0,RMS midpoint,-0.03656720109327906,False,False
+100,3,23,Healthy,0,RMS midpoint,-0.04047490977657514,False,False
+100,3,24,Healthy,0,RMS midpoint,-0.04009535461181479,False,False
+100,3,25,Healthy,0,RMS midpoint,-0.03793334817248761,False,False
+100,3,26,Healthy,0,RMS midpoint,-0.038517540104987216,False,False
+100,3,27,Healthy,0,RMS midpoint,-0.038208128271834535,False,False
+100,3,28,Healthy,0,RMS midpoint,-0.038771495531321504,False,False
+100,3,29,Healthy,0,RMS midpoint,-0.039224182233517466,False,False
+100,3,30,Healthy,0,RMS midpoint,-0.03758771345311693,False,False
+100,3,31,Healthy,0,RMS midpoint,-0.03916580844908124,False,False
+100,3,32,Healthy,0,RMS midpoint,-0.03845829355392244,False,False
+100,3,33,Healthy,0,RMS midpoint,-0.039690774393043374,False,False
+100,3,34,Healthy,0,RMS midpoint,-0.03788145506333625,False,False
+100,3,35,Healthy,0,RMS midpoint,-0.039659388076439706,False,False
+100,3,36,Healthy,0,RMS midpoint,-0.037462708262077996,False,False
+100,3,37,Healthy,0,RMS midpoint,-0.03769982021330065,False,False
+100,3,38,Healthy,0,RMS midpoint,-0.037833709021094994,False,False
+100,3,39,Healthy,0,RMS midpoint,-0.03987039514744202,False,False
+112,3,20,Inner race,7,RMS midpoint,0.1768562280933936,True,True
+112,3,21,Inner race,7,RMS midpoint,0.17410722536548104,True,True
+112,3,22,Inner race,7,RMS midpoint,0.1748613863778127,True,True
+112,3,23,Inner race,7,RMS midpoint,0.1757876482259059,True,True
+112,3,24,Inner race,7,RMS midpoint,0.1747212444065079,True,True
+112,3,25,Inner race,7,RMS midpoint,0.17899934623025557,True,True
+112,3,26,Inner race,7,RMS midpoint,0.178698373584363,True,True
+112,3,27,Inner race,7,RMS midpoint,0.171830712027534,True,True
+112,3,28,Inner race,7,RMS midpoint,0.17567181361983555,True,True
+112,3,29,Inner race,7,RMS midpoint,0.17155290162170625,True,True
+112,3,30,Inner race,7,RMS midpoint,0.1790428371585059,True,True
+112,3,31,Inner race,7,RMS midpoint,0.1817057031750021,True,True
+112,3,32,Inner race,7,RMS midpoint,0.17325648913319772,True,True
+112,3,33,Inner race,7,RMS midpoint,0.17496834090355137,True,True
+112,3,34,Inner race,7,RMS midpoint,0.17611130636574843,True,True
+112,3,35,Inner race,7,RMS midpoint,0.17736806472061498,True,True
+112,3,36,Inner race,7,RMS midpoint,0.1740677472228004,True,True
+112,3,37,Inner race,7,RMS midpoint,0.18149768028100619,True,True
+112,3,38,Inner race,7,RMS midpoint,0.17652545458487326,True,True
+112,3,39,Inner race,7,RMS midpoint,0.1693974603920719,True,True
+125,3,20,Ball,7,RMS midpoint,0.037964906573158486,True,True
+125,3,21,Ball,7,RMS midpoint,0.03618922384966297,True,True
+125,3,22,Ball,7,RMS midpoint,0.039566328189092254,True,True
+125,3,23,Ball,7,RMS midpoint,0.04486558796417442,True,True
+125,3,24,Ball,7,RMS midpoint,0.04066618089930915,True,True
+125,3,25,Ball,7,RMS midpoint,0.04077787517113793,True,True
+125,3,26,Ball,7,RMS midpoint,0.030149047478964935,True,True
+125,3,27,Ball,7,RMS midpoint,0.03682422451036135,True,True
+125,3,28,Ball,7,RMS midpoint,0.037323378114866634,True,True
+125,3,29,Ball,7,RMS midpoint,0.033897415496603384,True,True
+125,3,30,Ball,7,RMS midpoint,0.03653185673192691,True,True
+125,3,31,Ball,7,RMS midpoint,0.028321536700598005,True,True
+125,3,32,Ball,7,RMS midpoint,0.03747248205973899,True,True
+125,3,33,Ball,7,RMS midpoint,0.03534875373591548,True,True
+125,3,34,Ball,7,RMS midpoint,0.0358854668108185,True,True
+125,3,35,Ball,7,RMS midpoint,0.033547459618655406,True,True
+125,3,36,Ball,7,RMS midpoint,0.03197150101167531,True,True
+125,3,37,Ball,7,RMS midpoint,0.03372365224166293,True,True
+125,3,38,Ball,7,RMS midpoint,0.035470220624005566,True,True
+125,3,39,Ball,7,RMS midpoint,0.038828196120308855,True,True
+138,3,20,Outer race,7,RMS midpoint,0.8745022957189809,True,True
+138,3,21,Outer race,7,RMS midpoint,0.8804133722676895,True,True
+138,3,22,Outer race,7,RMS midpoint,0.8910991272980842,True,True
+138,3,23,Outer race,7,RMS midpoint,0.9057029696867216,True,True
+138,3,24,Outer race,7,RMS midpoint,0.8748970740478642,True,True
+138,3,25,Outer race,7,RMS midpoint,0.8891601515170313,True,True
+138,3,26,Outer race,7,RMS midpoint,0.8933280469392098,True,True
+138,3,27,Outer race,7,RMS midpoint,0.8969418207125959,True,True
+138,3,28,Outer race,7,RMS midpoint,0.8622394926745899,True,True
+138,3,29,Outer race,7,RMS midpoint,0.9291671943635047,True,True
+138,3,30,Outer race,7,RMS midpoint,0.8754574612206507,True,True
+138,3,31,Outer race,7,RMS midpoint,0.8746431038965411,True,True
+138,3,32,Outer race,7,RMS midpoint,0.8995344062674973,True,True
+138,3,33,Outer race,7,RMS midpoint,0.8957543862855062,True,True
+138,3,34,Outer race,7,RMS midpoint,0.8830023825256106,True,True
+138,3,35,Outer race,7,RMS midpoint,0.8618601552828715,True,True
+138,3,36,Outer race,7,RMS midpoint,0.9495745071454686,True,True
+138,3,37,Outer race,7,RMS midpoint,0.8620618647493147,True,True
+138,3,38,Outer race,7,RMS midpoint,0.9037080359277763,True,True
+138,3,39,Outer race,7,RMS midpoint,0.9179793785620254,True,True
+100,3,20,Healthy,0,Isolation Forest,-0.0416581980533966,False,False
+100,3,21,Healthy,0,Isolation Forest,-0.082070675016012,False,False
+100,3,22,Healthy,0,Isolation Forest,-0.0151678939758923,False,False
+100,3,23,Healthy,0,Isolation Forest,-0.0098912774793346,False,False
+100,3,24,Healthy,0,Isolation Forest,-0.0676832454722072,False,False
+100,3,25,Healthy,0,Isolation Forest,-0.0538766693947136,False,False
+100,3,26,Healthy,0,Isolation Forest,-0.0911938607899832,False,False
+100,3,27,Healthy,0,Isolation Forest,-0.0645047998834788,False,False
+100,3,28,Healthy,0,Isolation Forest,-0.0874647104181517,False,False
+100,3,29,Healthy,0,Isolation Forest,-0.0783386872022274,False,False
+100,3,30,Healthy,0,Isolation Forest,-0.0425796524374724,False,False
+100,3,31,Healthy,0,Isolation Forest,-0.0380516505834585,False,False
+100,3,32,Healthy,0,Isolation Forest,-0.061629649418757,False,False
+100,3,33,Healthy,0,Isolation Forest,-0.0564270592994925,False,False
+100,3,34,Healthy,0,Isolation Forest,-0.0665819427544712,False,False
+100,3,35,Healthy,0,Isolation Forest,-0.0906324595376027,False,False
+100,3,36,Healthy,0,Isolation Forest,-0.0565318511382274,False,False
+100,3,37,Healthy,0,Isolation Forest,-0.0555558721889116,False,False
+100,3,38,Healthy,0,Isolation Forest,-0.044137646970244,False,False
+100,3,39,Healthy,0,Isolation Forest,-0.05575637341139,False,False
+112,3,20,Inner race,7,Isolation Forest,0.1650814037934554,True,True
+112,3,21,Inner race,7,Isolation Forest,0.1566205457324794,True,True
+112,3,22,Inner race,7,Isolation Forest,0.1605346230749126,True,True
+112,3,23,Inner race,7,Isolation Forest,0.1554701789058213,True,True
+112,3,24,Inner race,7,Isolation Forest,0.1629229810133684,True,True
+112,3,25,Inner race,7,Isolation Forest,0.1596743015074675,True,True
+112,3,26,Inner race,7,Isolation Forest,0.1580498961175399,True,True
+112,3,27,Inner race,7,Isolation Forest,0.1614710087844999,True,True
+112,3,28,Inner race,7,Isolation Forest,0.1596680035740121,True,True
+112,3,29,Inner race,7,Isolation Forest,0.1738339800554568,True,True
+112,3,30,Inner race,7,Isolation Forest,0.1566205457324794,True,True
+112,3,31,Inner race,7,Isolation Forest,0.1540072404216558,True,True
+112,3,32,Inner race,7,Isolation Forest,0.1655066260097487,True,True
+112,3,33,Inner race,7,Isolation Forest,0.1604613786201487,True,True
+112,3,34,Inner race,7,Isolation Forest,0.1672664393445535,True,True
+112,3,35,Inner race,7,Isolation Forest,0.160725854937088,True,True
+112,3,36,Inner race,7,Isolation Forest,0.1571980839102933,True,True
+112,3,37,Inner race,7,Isolation Forest,0.1580890236145975,True,True
+112,3,38,Inner race,7,Isolation Forest,0.154981033616591,True,True
+112,3,39,Inner race,7,Isolation Forest,0.1594367002710219,True,True
+125,3,20,Ball,7,Isolation Forest,0.1445031375568314,True,True
+125,3,21,Ball,7,Isolation Forest,0.1202362371471971,True,True
+125,3,22,Ball,7,Isolation Forest,0.0701116356334632,True,True
+125,3,23,Ball,7,Isolation Forest,0.06665881234995,True,True
+125,3,24,Ball,7,Isolation Forest,0.0861524546176661,True,True
+125,3,25,Ball,7,Isolation Forest,0.089734373338869,True,True
+125,3,26,Ball,7,Isolation Forest,0.1024468060164401,True,True
+125,3,27,Ball,7,Isolation Forest,0.1034926509671194,True,True
+125,3,28,Ball,7,Isolation Forest,0.1172206685637987,True,True
+125,3,29,Ball,7,Isolation Forest,0.0978541481113852,True,True
+125,3,30,Ball,7,Isolation Forest,0.1481047967467078,True,True
+125,3,31,Ball,7,Isolation Forest,0.1422914677495418,True,True
+125,3,32,Ball,7,Isolation Forest,0.0876923448504916,True,True
+125,3,33,Ball,7,Isolation Forest,0.0838327539819179,True,True
+125,3,34,Ball,7,Isolation Forest,0.0899285403189739,True,True
+125,3,35,Ball,7,Isolation Forest,0.1071315453888114,True,True
+125,3,36,Ball,7,Isolation Forest,0.1012280750419535,True,True
+125,3,37,Ball,7,Isolation Forest,0.0612550912706589,True,True
+125,3,38,Ball,7,Isolation Forest,0.0781432410590882,True,True
+125,3,39,Ball,7,Isolation Forest,0.1308000674209511,True,True
+138,3,20,Outer race,7,Isolation Forest,0.1580182238675234,True,True
+138,3,21,Outer race,7,Isolation Forest,0.1607254129678539,True,True
+138,3,22,Outer race,7,Isolation Forest,0.1659722872664516,True,True
+138,3,23,Outer race,7,Isolation Forest,0.1655098352872968,True,True
+138,3,24,Outer race,7,Isolation Forest,0.1620804587278868,True,True
+138,3,25,Outer race,7,Isolation Forest,0.1716031723096813,True,True
+138,3,26,Outer race,7,Isolation Forest,0.1609303241800038,True,True
+138,3,27,Outer race,7,Isolation Forest,0.1577265421444057,True,True
+138,3,28,Outer race,7,Isolation Forest,0.1656007042422266,True,True
+138,3,29,Outer race,7,Isolation Forest,0.1716031723096813,True,True
+138,3,30,Outer race,7,Isolation Forest,0.1637457367872059,True,True
+138,3,31,Outer race,7,Isolation Forest,0.1716031723096813,True,True
+138,3,32,Outer race,7,Isolation Forest,0.1559021756749968,True,True
+138,3,33,Outer race,7,Isolation Forest,0.1716031723096813,True,True
+138,3,34,Outer race,7,Isolation Forest,0.1670882172793482,True,True
+138,3,35,Outer race,7,Isolation Forest,0.1663440670445832,True,True
+138,3,36,Outer race,7,Isolation Forest,0.1644871346520033,True,True
+138,3,37,Outer race,7,Isolation Forest,0.1614457680220709,True,True
+138,3,38,Outer race,7,Isolation Forest,0.1689853903304454,True,True
+138,3,39,Outer race,7,Isolation Forest,0.1557190245883215,True,True
+100,3,20,Healthy,0,One-Class SVM,0.061118298266396,True,False
+100,3,21,Healthy,0,One-Class SVM,0.0491296526053711,True,False
+100,3,22,Healthy,0,One-Class SVM,0.1720506476190842,True,False
+100,3,23,Healthy,0,One-Class SVM,0.2859817076877866,True,False
+100,3,24,Healthy,0,One-Class SVM,0.135212068513275,True,False
+100,3,25,Healthy,0,One-Class SVM,0.097970082012411,True,False
+100,3,26,Healthy,0,One-Class SVM,-0.0234950417937307,False,False
+100,3,27,Healthy,0,One-Class SVM,0.0575000083177736,True,False
+100,3,28,Healthy,0,One-Class SVM,-0.004982442802995,False,False
+100,3,29,Healthy,0,One-Class SVM,0.0472593692351707,True,False
+100,3,30,Healthy,0,One-Class SVM,0.1232790015138648,True,False
+100,3,31,Healthy,0,One-Class SVM,0.186106508427714,True,False
+100,3,32,Healthy,0,One-Class SVM,0.0803227915993609,True,False
+100,3,33,Healthy,0,One-Class SVM,0.0728628729596517,True,False
+100,3,34,Healthy,0,One-Class SVM,0.0343724675965464,True,False
+100,3,35,Healthy,0,One-Class SVM,0.042500184792887,True,False
+100,3,36,Healthy,0,One-Class SVM,0.0186271221047743,True,False
+100,3,37,Healthy,0,One-Class SVM,0.0219314529194042,True,False
+100,3,38,Healthy,0,One-Class SVM,0.0330351459758783,True,False
+100,3,39,Healthy,0,One-Class SVM,0.1728337155528909,True,False
+112,3,20,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,21,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,22,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,23,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,24,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,25,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,26,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,27,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,28,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,29,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,30,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,31,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,32,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,33,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,34,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,35,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,36,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,37,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,38,Inner race,7,One-Class SVM,0.951162833873867,True,True
+112,3,39,Inner race,7,One-Class SVM,0.951162833873867,True,True
+125,3,20,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,21,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,22,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,23,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,24,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,25,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,26,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,27,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,28,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,29,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,30,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,31,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,32,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,33,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,34,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,35,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,36,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,37,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,38,Ball,7,One-Class SVM,0.951162833873867,True,True
+125,3,39,Ball,7,One-Class SVM,0.951162833873867,True,True
+138,3,20,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,21,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,22,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,23,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,24,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,25,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,26,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,27,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,28,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,29,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,30,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,31,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,32,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,33,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,34,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,35,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,36,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,37,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,38,Outer race,7,One-Class SVM,0.951162833873867,True,True
+138,3,39,Outer race,7,One-Class SVM,0.951162833873867,True,True
